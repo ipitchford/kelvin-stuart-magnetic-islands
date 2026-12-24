@@ -1,0 +1,111 @@
+utc	source	query	count	outcome
+2026-12-24T12:29:07Z	OpenAlex	works?filter=cites%3AW4362598155&per_page=50&sort=publication_date%3Adesc&select=id%2Cdoi%2Cdisplay_name%2Cpublication_date%2Cprimary_location%2Cauthorships%2Cids	ERR	HTTP 429 rate limit: OpenAlex stopped
+2026-12-24T12:29:09Z	Hexagon API	Euler	20	returned 20
+2026-12-24T12:29:31Z	Semantic Scholar MCP paper_citations	arXiv:2304.00264	7	beta-plane (Chen-Dai-Lin-Wang); inertial MHD (Choi); John Trevor Stuart memoir; Taylor-Green; long-wave periodic shear; Dynamical magneto-rotational instability; Islands in stable fluid equilibria
+2026-12-24T12:29:44Z	Semantic Scholar MCP paper_citations	DOI:10.1007/s00222-026-01426-4	0	no citations linked to the journal record
+2026-12-24T12:29:44Z	Semantic Scholar MCP paper_batch_details	e8aee2cd...,347eebd1...,b6a61607...,arXiv:2304.00264	4	tool wrapper error but data returned: MRI paper = Lin, Wang, Wu arXiv 2310.10075; Choi 2609.14366; Drivas-Ginsberg 2305.11150; LLZ S2 citationCount 7
+2026-12-24T12:29:48Z	arXiv API	au:Tassi AND submittedDate:[202301010000 TO 202612242359]	26	returned 26 (sorted by submittedDate, newest first)
+2026-12-24T12:30:21Z	download	https://arxiv.org/pdf/2612.34232	1090701	HTTP 200; PDF; sha256 f417129de0aff599
+2026-12-24T12:30:24Z	download	https://arxiv.org/pdf/2609.14366	363443	HTTP 200; PDF; sha256 c11d48ab3ccbad0b
+2026-12-24T12:30:25Z	download	https://arxiv.org/pdf/2607.25836	493139	HTTP 200; PDF; sha256 9d40249c4964bc4b
+2026-12-24T12:30:27Z	download	https://arxiv.org/pdf/2605.01491	980490	HTTP 200; PDF; sha256 d3d64cb2e28097c8
+2026-12-24T12:30:28Z	Hexagon API	magnetic island	0	returned 0
+2026-12-24T12:30:29Z	download	https://arxiv.org/pdf/2601.23040	778125	HTTP 200; PDF; sha256 3477a3cb26f55d16
+2026-12-24T12:30:29Z	Hexagon API	coalescence	4	returned 4
+2026-12-24T12:30:31Z	download	https://arxiv.org/pdf/2509.18070	700139	HTTP 200; PDF; sha256 db5d2b5d37473cd7
+2026-12-24T12:30:31Z	Hexagon API	Harris sheet	0	returned 0
+2026-12-24T12:30:32Z	Hexagon API	Kelvin-Stuart	0	returned 0
+2026-12-24T12:30:32Z	download	https://arxiv.org/pdf/2408.15598	224435	HTTP 200; PDF; sha256 dbf56fce3a4168b8
+2026-12-24T12:30:33Z	Hexagon API	MHD	3	returned 3
+2026-12-24T12:30:34Z	download	https://arxiv.org/pdf/2402.18229	720469	HTTP 200; PDF; sha256 5be21c6709b9e1cf
+2026-12-24T12:30:35Z	Hexagon API	magnetohydrodynamic	2	returned 2
+2026-12-24T12:30:36Z	download	https://arxiv.org/pdf/2311.06885	755675	HTTP 200; PDF; sha256 f24488fa29f52b46
+2026-12-24T12:30:36Z	Hexagon API	current sheet	0	returned 0
+2026-12-24T12:30:38Z	Hexagon API	tearing	1	returned 1
+2026-12-24T12:30:38Z	download	https://arxiv.org/pdf/2305.11150	722695	HTTP 200; PDF; sha256 5145ed4c2bac3ed0
+2026-12-24T12:30:39Z	Hexagon API	reconnection	1	returned 1
+2026-12-24T12:30:41Z	Hexagon API	cat's eye	0	returned 0
+2026-12-24T12:30:40Z	download	https://arxiv.org/pdf/2310.10075	603136	HTTP 200; PDF; sha256 f6acd0a5150ae804
+2026-12-24T12:30:42Z	download	https://arxiv.org/pdf/2602.06933	397665	HTTP 200; PDF; sha256 2b79d83c39a3044d
+2026-12-24T12:30:57Z	GitHub gh search repos	Kelvin-Stuart	2	rc=0
+2026-12-24T12:31:00Z	GitHub gh search code	Kelvin-Stuart	5	rc=0
+2026-12-24T12:31:03Z	GitHub gh search repos	magnetic island coalescence	0	rc=0
+2026-12-24T12:31:05Z	GitHub gh search code	magnetic island coalescence	30	rc=0
+2026-12-24T12:31:08Z	GitHub gh search repos	Kelvin Stuart MHD	0	rc=0
+2026-12-24T12:31:11Z	GitHub gh search code	Kelvin Stuart MHD	0	rc=0
+2026-12-24T12:31:13Z	GitHub gh search repos	Harris sheet stability	0	rc=0
+2026-12-24T12:31:16Z	GitHub gh search code	Harris sheet stability	0	rc=0
+2026-12-24T12:31:19Z	HAL API search	title_t:("magnetic island chains")	1	to locate an open copy of Tassi (2025)
+2026-12-24T12:31:31Z	download (HAL)	https://hal.science/hal-05294935/document	649900	curl rc=0; one attempt (earlier session: two timeouts at 08:11 and 08:13)
+2026-12-24T12:33:03Z	arXiv API	all:"Kelvin-Stuart"	3	returned 3 (sorted by submittedDate, newest first)
+2026-12-24T12:33:06Z	arXiv API	ti:"Kelvin-Stuart"	1	returned 1 (sorted by submittedDate, newest first)
+2026-12-24T12:33:10Z	arXiv API	abs:"magnetic island" AND (abs:instability OR abs:coalescence)	113	returned 60 (sorted by submittedDate, newest first)
+2026-12-24T12:33:13Z	arXiv API	abs:"magnetic islands" AND (abs:instability OR abs:coalescence)	113	returned 60 (sorted by submittedDate, newest first)
+2026-12-24T12:33:17Z	arXiv API	abs:"Stuart vortices" AND (abs:MHD OR abs:magnetohydrodynamic OR abs:magnetic)	1	returned 1 (sorted by submittedDate, newest first)
+2026-12-24T12:33:21Z	arXiv API	abs:"coalescence instability"	13	returned 13 (sorted by submittedDate, newest first)
+2026-12-24T12:33:24Z	arXiv API	abs:"Harris sheet" AND (abs:ideal OR abs:stability)	5	returned 5 (sorted by submittedDate, newest first)
+2026-12-24T12:33:28Z	arXiv API	abs:"Harris current sheet" AND (abs:ideal OR abs:stability)	10	returned 10 (sorted by submittedDate, newest first)
+2026-12-24T12:33:31Z	arXiv API	abs:"current sheet" AND abs:"ideal MHD" AND abs:stability	2	returned 2 (sorted by submittedDate, newest first)
+2026-12-24T12:33:35Z	arXiv API	abs:"cat\x27s eye" AND abs:magnetic	0	returned 0 (sorted by submittedDate, newest first)
+2026-12-24T12:33:38Z	arXiv API	abs:"cat\x27s-eye" AND abs:magnetic	0	returned 0 (sorted by submittedDate, newest first)
+2026-12-24T12:33:42Z	arXiv API	abs:"cats eye" AND abs:magnetic	8	returned 8 (sorted by submittedDate, newest first)
+2026-12-24T12:33:45Z	arXiv API	cat:math.AP AND submittedDate:[202612010000 TO 202612242359] AND (all:MHD OR all:magnetohydrodynamic OR all:magnetohydrodynamics OR all:"magnetic island" OR all:"magnetic islands" OR all:"current sheet" OR all:Harris OR all:"Kelvin-Stuart" OR all:coalescence OR all:reconnection)	20	returned 20 (sorted by submittedDate, newest first)
+2026-12-24T12:33:50Z	arXiv API	cat:math-ph AND submittedDate:[202612010000 TO 202612242359] AND (all:MHD OR all:magnetohydrodynamic OR all:magnetohydrodynamics OR all:"magnetic island" OR all:"magnetic islands" OR all:"current sheet" OR all:Harris OR all:"Kelvin-Stuart" OR all:coalescence OR all:reconnection)	11	returned 11 (sorted by submittedDate, newest first)
+2026-12-24T12:33:09Z	WebSearch (standard)	"Kelvin-Stuart" magnetic islands linear instability odd period triple-periodic Remark 7.1 Liao Lin Zhu	10	LLZ (arXiv 2304.00264), NJU news item, unrelated island-physics preprints; nothing resolving Remark 7.1
+2026-12-24T12:33:09Z	WebSearch (standard)	Kelvin-Stuart magnetic islands instability 2026 ideal MHD multi-periodic perturbations	10	LLZ; Choi 2609.14366; Finn-Kaw OSTI report 7240003; OSTI 7364034; EPFL helical islands; nothing on odd periods
+2026-12-24T12:33:09Z	WebSearch (standard)	rigorous proof ideal MHD stability Harris current sheet incompressible planar tanh magnetic field	10	tearing/current-sheet physics preprints, current-vortex sheet stability papers (1510.02228, 2410.20782); no rigorous ideal-stability proof for the Harris sheet
+2026-12-24T12:33:54Z	arXiv API	cat:physics.plasm-ph AND submittedDate:[202612010000 TO 202612242359] AND (all:MHD OR all:magnetohydrodynamic OR all:magnetohydrodynamics OR all:"magnetic island" OR all:"magnetic islands" OR all:"current sheet" OR all:Harris OR all:"Kelvin-Stuart" OR all:coalescence OR all:reconnection)	26	returned 26 (sorted by submittedDate, newest first)
+2026-12-24T12:33:58Z	arXiv API	cat:math.AP AND submittedDate:[202612010000 TO 202612242359]	1371	returned 5 (sorted by submittedDate, newest first)
+2026-12-24T12:34:01Z	arXiv API	cat:math-ph AND submittedDate:[202612010000 TO 202612242359]	949	returned 5 (sorted by submittedDate, newest first)
+2026-12-24T12:34:05Z	arXiv API	cat:physics.plasm-ph AND submittedDate:[202612010000 TO 202612242359]	168	returned 5 (sorted by submittedDate, newest first)
+2026-12-24T12:34:09Z	arXiv API	abs:tearing AND (cat:math.AP OR cat:math-ph OR cat:math.DS)	25	returned 25 (sorted by submittedDate, newest first)
+2026-12-24T12:33:55Z	WebSearch (standard)	rigorous mathematical proof tearing mode instability resistive MHD shear magnetic field Harris sheet arXiv math.AP	10	physics tearing papers (2402.12005, 2410.23309, 2503.20740, 1809.06154, 2602.17400); no rigorous theorem-proof paper surfaced
+2026-12-24T12:33:55Z	WebSearch (standard)	"coalescence instability" magnetic islands rigorous proof energy principle index theorem Lin Zeng ideal MHD	10	Finn-Kaw (OSTI 7240003; Phys. Fluids 1977), OSTI 7364034, LLZ, arXiv 1503.04793 (periodic magnetostatic equilibria), 2201.01135 (cites Bondeson 1983 energy argument); no resolution of Remark 7.1
+2026-12-24T12:34:12Z	arXiv API	abs:"magnetic island" AND (cat:math.AP OR cat:math-ph OR cat:math.DS)	9	returned 9 (sorted by submittedDate, newest first)
+2026-12-24T12:34:16Z	arXiv API	au:"Lin, Zhiwu" AND (abs:MHD OR abs:magnetohydrodynamic OR abs:magnetic OR abs:plasma)	7	returned 7 (sorted by submittedDate, newest first)
+2026-12-24T12:34:19Z	arXiv API	abs:"index theorem" AND (abs:MHD OR abs:magnetohydrodynamic OR abs:"magnetic field")	27	returned 27 (sorted by submittedDate, newest first)
+2026-12-24T12:34:23Z	arXiv API	all:Fadeev AND all:magnetic AND all:equilibrium	1	returned 1 (sorted by submittedDate, newest first)
+2026-12-24T12:34:27Z	arXiv API	abs:"X-point" AND abs:"ideal MHD" AND abs:instability	0	returned 0 (sorted by submittedDate, newest first)
+2026-12-24T12:34:30Z	arXiv API	abs:"modulational instability" AND (abs:MHD OR abs:magnetohydrodynamic)	5	returned 5 (sorted by submittedDate, newest first)
+2026-12-24T12:34:31Z	Crossref API works/DOI	10.1007/BF02733547	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:32Z	Crossref API works/DOI	10.1063/1.1706761	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:34Z	Crossref API works/DOI	10.1063/1.861709	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:35Z	Crossref API works/DOI	10.1063/1.862507	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:37Z	Crossref API works/DOI	10.1063/1.864249	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:38Z	Crossref API works/DOI	10.1016/0003-4916(60)90023-3	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:40Z	Crossref API works/DOI	10.1103/PhysRevLett.44.1069	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:42Z	Crossref API works/DOI	10.1088/0029-5515/5/3/007	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:43Z	Crossref API works/DOI	10.1088/1751-8113/42/33/335501	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:45Z	Crossref API works/DOI	10.1063/5.0283962	1	HTTP 200 (bibliographic check)
+2026-12-24T12:34:46Z	Crossref API works/DOI	10.1007/s00222-026-01426-4	1	HTTP 200 (bibliographic check)
+2026-12-24T12:36:10Z	arXiv API id_list	0901.2522,2004.03243,1809.08544,1503.04793,2201.01135,1801.08412,2612.10426,2608.05994	8	abstracts read
+2026-12-24T12:36:33Z	arXiv API	(au:"Zhu, Hao" OR au:"Liao, Shasha") AND (abs:MHD OR abs:magnetohydrodynamic OR abs:magnetic OR abs:plasma)	7	returned 7 (sorted by submittedDate, newest first)
+2026-12-24T12:36:37Z	arXiv API	abs:"sheared magnetic field" AND (cat:math.AP OR cat:math-ph)	2	returned 2 (sorted by submittedDate, newest first)
+2026-12-24T12:36:40Z	arXiv API	abs:"magnetic shear" AND (cat:math.AP OR cat:math-ph) AND (abs:stability OR abs:instability)	4	returned 4 (sorted by submittedDate, newest first)
+2026-12-24T12:36:44Z	arXiv API	abs:"current sheet" AND (cat:math.AP OR cat:math-ph)	9	returned 9 (sorted by submittedDate, newest first)
+2026-12-24T12:36:47Z	arXiv API	abs:magnetostatic AND abs:instability AND (cat:math.AP OR cat:math-ph)	2	returned 2 (sorted by submittedDate, newest first)
+2026-12-24T12:36:51Z	arXiv API	abs:"Grad-Shafranov" AND (abs:instability OR abs:stability) AND (cat:math.AP OR cat:math-ph)	1	returned 1 (sorted by submittedDate, newest first)
+2026-12-24T12:36:54Z	arXiv API	abs:"island coalescence" OR ti:"island coalescence"	37	returned 37 (sorted by submittedDate, newest first)
+2026-12-24T12:36:58Z	arXiv API	abs:"ideal MHD" AND abs:"linear instability" AND (cat:math.AP OR cat:math-ph)	0	returned 0 (sorted by submittedDate, newest first)
+2026-12-24T12:37:00Z	download	https://arxiv.org/pdf/1809.08544	514946	HTTP 200; PDF; sha256 8bd087e8381feb48
+2026-12-24T12:37:59Z	Crossref API query.bibliographic	Bondeson Linear analysis of the coalescence instability Physics of Fluids 1983	3	HTTP 200
+2026-12-24T12:38:06Z	Crossref API query.bibliographic	Fadeev Kvartskhava Komarov Self-focusing of local plasma currents Nuclear Fusion 1965	3	HTTP 200
+2026-12-24T12:38:12Z	Crossref API query.bibliographic	Zhai Zhang Zhao Long time behavior of Alfven waves in a flowing plasma generation of the magnetic island	3	HTTP 200
+2026-12-24T12:38:19Z	Crossref API query.bibliographic	Bondeson Three-dimensional instability of magnetic islands Physical Review Letters 1983	3	HTTP 200
+2026-12-24T12:39:05Z	Crossref API query.bibliographic	Stern Joint instability of hydromagnetic fields which are separately stable Physics of Fluids 1963	2	HTTP 200
+2026-12-24T12:39:08Z	Crossref API query.bibliographic	Hirota Tatsuno Yoshida Resonance between continuous spectra secular behavior of Alfven waves in a flowing plasma 2005	2	HTTP 200
+2026-12-24T12:39:13Z	GitHub gh api contents	OpenRSI-Foundation/openrsi-physics commons/p/PC-006653/index.html	1	code-search hit for "magnetic island coalescence"; read as data
+2026-12-24T12:39:14Z	GitHub gh api contents	OpenRSI-Foundation/openrsi-physics commons/p/PC-001308/index.html	1	code-search hit for "magnetic island coalescence"; read as data
+2026-12-24T12:39:50Z	Semantic Scholar MCP paper_citations	DOI:10.1063/1.861709 (Finn-Kaw 1977), limit 200	170	about 170 citing works listed (1977-2026); titles screened; physics and numerics; flagged for abstracts: 10.1016/0375-9601(85)90439-6, 10.1063/1.860673, 10.1063/1.864948; 2026 items: 2610.22510, 2609.07104, Weibel, EMHD, LLZ journal record, gyrokinetic islands, 2602.18706
+2026-12-24T12:39:50Z	Crossref API works/DOI	10.1016/0375-9601(85)90439-6	1	HTTP 200 (abstract check, Finn-Kaw citer)
+2026-12-24T12:39:51Z	Crossref API works/DOI	10.1063/1.860673	1	HTTP 200 (abstract check, Finn-Kaw citer)
+2026-12-24T12:39:53Z	Crossref API works/DOI	10.1063/1.864948	1	HTTP 200 (abstract check, Finn-Kaw citer)
+2026-12-24T12:39:54Z	Crossref API works/DOI	10.1063/1.859340	1	HTTP 200 (abstract check, Finn-Kaw citer)
+2026-12-24T12:41:42Z	Semantic Scholar MCP paper_relevance_search	magnetic islands linear instability odd periodic perturbations Kelvin-Stuart ideal MHD	4	LLZ (journal and arXiv records) and two MHD Kelvin-Helmholtz simulation papers; nothing on odd periods
+2026-12-24T12:41:42Z	Semantic Scholar MCP paper_relevance_search	Harris current sheet ideal MHD stability energy principle	ERR	HTTP 429 rate limit (unauthenticated); Semantic Scholar relevance search not used again
+2026-12-24T12:41:42Z	Semantic Scholar MCP paper_relevance_search	rigorous proof tearing mode instability magnetohydrodynamics shear magnetic field	ERR	HTTP 429 rate limit (sent in parallel with the previous one); not retried
+2026-12-24T12:41:42Z	WebSearch (standard)	coalescence instability three magnetic islands triple period chain odd number of islands linear ideal MHD subharmonic	10	Finn-Kaw (OSTI 7240003, 7364034 report PDF at UNT), OSTI 5723863, LLZ (Remark 7.1 quoted as open), unrelated; nothing on three-island or odd-period linear instability
+2026-12-24T12:41:59Z	download	https://digital.library.unt.edu/ark:/67531/metadc1444104/m2/1/high_res_d/7364034.pdf	1286455	HTTP 200; PDF; sha256 45354c545985a9e5
+2026-12-24T12:45:25Z	OSTI API records	title:"Finite-resistivity instabilities of a sheet pinch"	3	HTTP 200
+2026-12-24T12:45:28Z	OSTI API records	title:"coalescence instability" AND author:Bondeson	0	HTTP 200
+2026-12-24T12:48:33Z	download	https://arxiv.org/pdf/1303.0887	224152	HTTP 200; PDF; sha256 99f066cb863512e7

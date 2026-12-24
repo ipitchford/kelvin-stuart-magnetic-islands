@@ -1,0 +1,26 @@
+1. (F1) -Lap phi = g(phi), g(s) = -e^{-2s}; g'(phi) = 2 e^{-2 phi} = 2(1-eps^2)/C^2                        PASS
+2. (F2) B = grad^perp phi = (phi_y, -phi_x); div B = 0; D phi = 0                                          PASS
+3. (2.2) D y = eps tau and tau = -phi_x/eps                                                                PASS
+4. (F3) A~ tau = -Lap tau - g' tau = 0                                                                     PASS
+5. (F4) u = 2 sinh^2(y/2) - 2 eps sin^2(x/2); D u = 0; u = 0 at (0,0), u = -2 eps at (pi,0)                PASS
+6. (F4) separatrix: u(x, 2 arsinh(sqrt(eps) sin(x/2))) = 0                                                 PASS
+7. (F5) u(x, Y(x,c)) = c for Y = 2 arsinh sqrt(c/2 + eps sin^2(x/2)); on level sets -u_x/u_y = B2/B1       PASS
+8. (F5) D x = B1 and D u = 0, so D[F(x,u)] = B1 (d_x F)(x,u) by the chain rule: D = B1 d_x at fixed c; one sample F PASS
+9. (2.3) G(c) = 2 arsinh sqrt(c/2): cosh G = 1 + c (so G = arccosh(1+c)); G'(c) = 1/sqrt(c(c+2)); eta(0,y) = sgn(y) G(2 sinh^2(y/2)) = y for y > 0 and for y < 0 (sinh(eta/2) = sinh(y/2)) PASS
+10. (2.4) grad eta = sgn(y) grad u/sqrt(u(u+2)) on O: eta = G(u) on O_+, -G(u) on O_- (both components); sqrt(2c) sqrt(1+c/2) = sqrt(c(c+2)) PASS
+11. |grad u|^2 = eps^2 sin^2 x + sinh^2 y; u(u+2) = sinh^2 y - 4 eps sin^2(x/2) cosh y + 4 eps^2 sin^4(x/2) PASS
+12. Lemma 4.1: d_x tau(0,y) = 1/(cosh y + eps); e^{i pi a} - e^{-i pi a} = 2 i sin(pi a)                   PASS
+13. Section 5: D A = -chi(y) zeta'(x/y) (B1/y - B2 x/y^2) - zeta(x/y) chi'(y) B2 for A = 1 - chi(y) zeta(x/y) PASS
+14. (6.2) b in C^1: b, b_x vanish at x = +-1/2 and b, b_y at y = 1, 3; int |grad b|^2 = 15 pi^2/32; int_1^3 sin^2(pi(y-1)/2) dy = 1 PASS
+    int |grad b|^2 = 15/32 * pi^2
+15. Theorem A: min_t (-4 t s k + t^2 E) at t = 2 s k/E, value -4 s^2 k^2/E; with E = 15 pi^2/32: t = 64 s k/(15 pi^2), value -128 s^2 k^2/(15 pi^2) PASS
+16. Lemma 8.2: h = tanh y: h'' = -2 sech^2 y h; (hw)'^2 - 2 sech^2 (hw)^2 = h^2 w'^2 + ((h'/h)(hw)^2)'; h'/h = 2/sinh 2y PASS
+17. Section 8, eps = 0: B = (tanh y, 0), g'_0 = 2 sech^2 y, gamma_0 = tanh y, (3.40) = cos(x/2) sech^{1/2} y = D_0[2 sin(x/2) sech^{1/2} y / tanh y] PASS
+N1. control: 4 with g'/2 in place of g' must not simplify to 0                                             PASS
+N2. control: 6 with eps in place of sqrt(eps) must not simplify to 0                                       PASS
+N3. control: 16 with +2 sech^2 in place of -2 sech^2 must not simplify to 0                                PASS
+N4. control: 14 with 15 pi^2/16 must not hold                                                              PASS
+N5. control: 10 with +G(u) in place of -G(u) on O_- must not simplify to 0                                 PASS
+N6. control: 9 with +G in place of -G for y < 0 must not simplify to 0                                     PASS
+23 of 23 checks pass
+OVERALL symcheck: PASS

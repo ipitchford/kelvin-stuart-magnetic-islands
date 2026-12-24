@@ -1,0 +1,63 @@
+{
+ "title": "Multi-periodic and modulational instability of Kelvin–Stuart magnetic islands, and spectral stability of the Harris sheet",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "description": "<p><strong>Unrefereed research candidate.</strong> Multi-periodic and modulational instability of Kelvin–Stuart magnetic islands, and spectral stability of the Harris sheet. For every ε in (0, 1) the Kelvin–Stuart magnetic islands of planar ideal magnetohydrodynamics are linearly unstable under every modulational perturbation and every 2mπ-periodic perturbation with m ≥ 2, odd or even, which answers the question of Remark 7.1 of Liao, Lin and Zhu; the Harris current sheet (ε = 0) is spectrally stable under all of them.</p><p><strong>Context.</strong> The Kelvin–Stuart (Fadeev) magnetic islands φ_ε = ln[(cosh y + ε cos x)/√(1 − ε²)], 0 ≤ ε &lt; 1, are static equilibria of planar incompressible ideal magnetohydrodynamics (MHD). For ε &gt; 0 the field lines form a chain of magnetic islands: closed lines around the O-points, separated from open lines by separatrices that cross at the X-points. At ε = 0 the family is the Harris current sheet, whose field (tanh y, 0) reverses across the null line y = 0. Neighbouring islands of a chain tend to attract and merge (coalescence). Liao, Lin and Zhu (Invent. Math. 245 (2026) 1215–1376, doi:10.1007/s00222-026-01426-4; arXiv:2304.00264v4; LLZ below) treated the family rigorously through the separable Hamiltonian structure of the linearised equations and the index theorem of Lin and Zeng. Their Theorem 1.5 states that for 0 ≤ ε &lt; 1 the equilibrium is (1) linearly unstable under double-periodic perturbations and (2) spectrally stable under co-periodic ones. Their Remark 7.1 records as open whether the islands are linearly unstable under 2mπ-periodic perturbations for odd m &gt; 1, the triple-periodic case in particular. A perturbation is modulational with Bloch number α ∉ Z if it has the form e^{iαx} p(x, y) with p 2π-periodic in x (α-Bloch).</p><p><strong>Results.</strong> (1) Theorem A: let 0 &lt; ε &lt; 1 and α ∈ R \\ Z. The linearisation of planar ideal MHD at (0, φ_ε) has a solution e^{λt}(φ_*, ω_*) with λ &gt; 0 and (φ_*, ω_*) ≠ 0 α-Bloch of finite energy. (2) Corollary B: let 0 &lt; ε &lt; 1 and m ≥ 2. The linearisation on T_{2mπ} × R has at least m − 1 linearly independent real eigenfunctions of finite energy with positive eigenvalues; each satisfies the constraints of the energy spaces of LLZ, and n^−(Ã_{ε,m}|R(D_{ε,m})) ≥ m − 1 in the notation of LLZ. For odd m, in particular m = 3, this answers the question of LLZ Remark 7.1. For m = 2 it is LLZ Theorem 1.5(1) for 0 &lt; ε &lt; 1, with a proof that does not use the test function (3.40), the identity (3.41), Lemma 3.10 or Corollaries 3.5–3.6 of LLZ. (3) Theorem C: let ε = 0. For every α ∈ R \\ Z, every element of the closure of the range of the transport operator vanishes on the null line y = 0, the energy form is positive definite on that closure, and the α-Bloch linearisation is spectrally stable, with solutions growing at most like 1 + |t|³. Moreover n^−(Ã_{0,m}|R(D_{0,m})) = 0 for every m ≥ 1, and, with LLZ Theorem 1.5(2) for the co-periodic sector, the Harris sheet is spectrally stable under 2mπ-periodic perturbations for every m ≥ 1.</p><p><strong>Consequence.</strong> Relation to LLZ Theorem 1.5(1): LLZ Theorem 1.5(1) holds for 0 &lt; ε &lt; 1; its statement also includes ε = 0, where the Harris sheet is spectrally stable under double-periodic perturbations. Together, Corollary B and Theorem C show that the instability holds exactly for 0 &lt; ε &lt; 1. At ε = 0 the test function (3.40) of LLZ is cos(x/2) sech^{1/2} y, whose trace on y = 0 is cos(x/2), not zero, so it does not lie in the closure of the range of the transport operator. This agrees with the physical picture: in ideal MHD the magnetic potential on the null line is frozen, while the tearing instability of the sheet pinch changes the topology of the field lines and is excluded in ideal dynamics. For 0 &lt; ε &lt; 1 the double-periodic case is LLZ&#x27;s theorem; its published proof uses steps that the companion release (doi:10.5281/zenodo.25600802) found incomplete for ε &gt; 0, and the argument here gives a complete proof that replaces each of those steps (Section 9 of the paper).</p><p><strong>Method.</strong> How the proof works: the negative direction is built from the translation mode of the islands, τ_ε = sin x/(cosh y + ε cos x), twisted by the Bloch phase across the line x = 0 through the X-points. The twisted mode F_α has zero energy, and its bilinear form with any other direction reduces to a boundary term on that line. It is not in the range of the field-line transport operator, because its only Bloch-compatible potential has logarithmically divergent energy at the separatrix; it lies in the closure of that range, which is what the index theorem of Lin and Zeng requires, and explicit approximate potentials show this. Adding a small bump outside the islands, which lies in the range, gives a negative direction of the energy form: Q_ε[F_α + tH] ≤ −(128/(15π²)) k_1² sin²(πα) &lt; −0.034 sin²(πα), uniformly in ε. At ε = 0 every element of the closure of the range vanishes on the null line, where −∂_y² − 2 sech² y is nonnegative.</p><p><strong>Related work.</strong> Credit: the separable Hamiltonian framework, the reduction to a negative direction of the energy form on the range of the transport operator, Theorem 1.5 and the question of Remark 7.1 are due to Liao, Lin and Zhu; the index theorem is that of Lin and Zeng. A companion release (Anonymous 2026, doi:10.5281/zenodo.25600802) uses a twisted translation mode for the Euler problem of the same family; the MHD problem differs because the admissible directions are constrained by transport along field lines. Zhai, Zhang and Zhao (Arch. Ration. Mech. Anal. 242 (2021), Theorem 1.1) proved, for a channel, that the Fourier coefficients of the magnetic potential on the null line are constant in time; the paper&#x27;s Lemma 8.1 is the linearised form of flux freezing on the null line in the setting of LLZ. A dated literature search on 24 December 2026 (12:27–12:54 UTC: the works citing LLZ, read in full text; arXiv queries and listings; Crossref; GitHub; web search), with a re-screen before release, found nothing that settles LLZ Remark 7.1, proves instability of the islands for odd periods or for modulational perturbations, or treats the spectral stability of the Harris sheet in the energy spaces of LLZ. The search is of limited scope and is not a proof of novelty; no priority is claimed.</p><p><strong>Scope.</strong> Not claimed: the exact number of unstable modes for m ≥ 2 (only the lower bound m − 1); growth rates; nonlinear instability; any statement for perturbations outside the energy spaces of Section 2 of the paper; whether the counts that LLZ derive from their (3.41) and Corollaries 3.5–3.6 hold for ε &gt; 0, which is not decided here; formal (proof-assistant) verification; priority.</p><p><strong>Assurance.</strong> The proofs are analytic. Trusted inputs: the index theorem of Lin and Zeng (Comm. Pure Appl. Math. 75 (2022), Theorem 2.1 with Remark 2.2), in the form of LLZ Lemma 3.1, whose hypotheses the paper verifies in the Bloch spaces; and LLZ Theorem 1.5(2), for the co-periodic sector at ε = 0 only. Everything else is proved in the paper. The programs check elementary steps; they are not the proof: exact identities (SymPy) and numerical constants in ball arithmetic (Arb, in FLINT 3.6.0, through python-flint 0.9.0), each with negative controls, and floating-point illustrations that no proof uses. verify.sh re-runs 23 runs and compares them with the reference outputs: every verdict must be identical, numbers in labels, thresholds and parameters must be textually identical, ball enclosures must intersect, and tolerances apply only to measured values printed after &quot;= &quot; in the floating-point runs; the release replay of the frozen package (verify.sh full, CPython 3.13.5 on macOS arm64) matched all 23 runs. The work is AI-assisted. AI-assisted adversarial review in two rounds on 24 December 2026. Round 1 found five minor points in the mathematics, all fixed. Round 2 found nothing in the mathematics, and six issues in the programs and their documentation, all fixed and covered by negative controls. Internally checked; not peer reviewed; not formally verified.</p><p><strong>Author and licences.</strong> Author: Anonymous. Everything except the programs and the licence texts: CC0-1.0. Programs (the .py files in identities/ and float/, verify.sh and verify_compare.py): MIT. The fonts embedded in the PDF keep their own licences (licences/OFL-1.1.txt for the AMS symbol font MSBM10). Cited works keep their own rights; the paper of Liao, Lin and Zhu is not included.</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-12-24",
+ "keywords": [
+  "magnetohydrodynamics",
+  "ideal MHD",
+  "magnetic islands",
+  "coalescence instability",
+  "Kelvin–Stuart equilibria",
+  "Harris current sheet",
+  "linear instability",
+  "spectral stability",
+  "modulational instability",
+  "Bloch waves",
+  "separable Hamiltonian systems",
+  "index theorem"
+ ],
+ "notes": "Everything except the programs and the licence texts: CC0-1.0. Programs (the .py files in identities/ and float/, verify.sh and verify_compare.py): MIT. The fonts embedded in the PDF keep their own licences (see LICENSE-TEXT, LICENSE-CODE, licences/). Cited works keep their own rights.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/kelvin-stuart-magnetic-islands/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/kelvin-stuart-magnetic-islands/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1007/s00222-026-01426-4",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25600802",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://arxiv.org/abs/2304.00264v4",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://arxiv.org/abs/1303.0887",
+   "relation": "references",
+   "scheme": "url"
+  }
+ ],
+ "doi": "10.5281/zenodo.25605511"
+}

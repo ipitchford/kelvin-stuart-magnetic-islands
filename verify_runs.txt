@@ -1,0 +1,38 @@
+# Runs executed by verify.sh.  One run per line, whitespace-separated columns:
+#   name     reference output <folder>/expected/<name>.out (standard output, TIME lines ignored)
+#   folder   folder that holds the scripts and expected/
+#   kind     cert (exact or ball-arithmetic decisions: every decision prints PASS or FAIL, a failure
+#            makes the exit status nonzero, and the output ends with OVERALL ... PASS) or float
+#            (floating-point illustrations: not part of any proof; compared with a declared
+#            tolerance, see verify_compare.py)
+#   expect   ok = exit status 0
+#   modes    comma list of quick, full
+#   command  script and arguments; run as  $PYTHON -I -O <command>  inside a copy of the folder
+# Runs are started in the order listed, two at a time, and each pair finishes before the next
+# starts.  The float runs f_eXXX_aYYY are float_check.py at eps = X/100 and alpha = 1/3,
+# sqrt2 - 1, 1/2, 2/3 (a033, a041, a050, a067).
+#
+# name           folder      kind   expect  modes       command
+symcheck         identities  cert   ok      quick,full  symcheck.py
+constants        identities  cert   ok      quick,full  constants.py
+harris           float       float  ok      quick,full  harris_check.py
+f_e050_a033      float       float  ok      quick,full  float_check.py 0.5 0.3333333333333333
+f_e095_a050      float       float  ok      quick,full  float_check.py 0.95 0.5
+f_e005_a033      float       float  ok      full        float_check.py 0.05 0.3333333333333333
+f_e005_a041      float       float  ok      full        float_check.py 0.05 0.41421356237309515
+f_e005_a050      float       float  ok      full        float_check.py 0.05 0.5
+f_e005_a067      float       float  ok      full        float_check.py 0.05 0.6666666666666666
+f_e030_a033      float       float  ok      full        float_check.py 0.3 0.3333333333333333
+f_e030_a041      float       float  ok      full        float_check.py 0.3 0.41421356237309515
+f_e030_a050      float       float  ok      full        float_check.py 0.3 0.5
+f_e030_a067      float       float  ok      full        float_check.py 0.3 0.6666666666666666
+f_e050_a041      float       float  ok      full        float_check.py 0.5 0.41421356237309515
+f_e050_a050      float       float  ok      full        float_check.py 0.5 0.5
+f_e050_a067      float       float  ok      full        float_check.py 0.5 0.6666666666666666
+f_e080_a033      float       float  ok      full        float_check.py 0.8 0.3333333333333333
+f_e080_a041      float       float  ok      full        float_check.py 0.8 0.41421356237309515
+f_e080_a050      float       float  ok      full        float_check.py 0.8 0.5
+f_e080_a067      float       float  ok      full        float_check.py 0.8 0.6666666666666666
+f_e095_a033      float       float  ok      full        float_check.py 0.95 0.3333333333333333
+f_e095_a041      float       float  ok      full        float_check.py 0.95 0.41421356237309515
+f_e095_a067      float       float  ok      full        float_check.py 0.95 0.6666666666666666

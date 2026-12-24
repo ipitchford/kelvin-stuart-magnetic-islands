@@ -1,0 +1,19 @@
+FLOAT ILLUSTRATION (not a certificate): parameters eps 0.9500, alpha 0.333333
+(1) E[F1] = 85.92390164, M[F1] = 85.92390164, exact M[tau] = 8 pi/(3(1-eps^2)) = 85.92390164; |Q[F1]| = |E - M| < 1e-8: True
+(2) closed field line at level C 0.24000 (period = 1.5528): |oint tau ds| < 1e-6: True
+(2) closed field line at level C 1.00000 (period = 6.9462): |oint tau ds| < 1e-6: True
+(2) closed field line at level C 1.76000 (period = 16.5511): |oint tau ds| < 1e-6: True
+(2) closed field line at level C 1.93100 (period = 26.6979): |oint tau ds| < 1e-6: True
+    min u on supp b = 0.4272 (> 0: outside the islands)
+    E_b = 4.62637706 (exact 15 pi^2/32 = 4.62637706), int g' b^2 = 0.00267172, k_eps = 0.21727079
+(3) Q(F1,H) by area quadrature: real part = -0.3763242, |imaginary part| < 1e-12: True ; formula (4.2): -2 sin(pi alpha) k_eps = -0.3763241 ; |difference| < 1e-6: True
+(4) t* = 0.081343: Q[F1 + t* H] = -0.030629 (bound -4 sin^2(pi alpha) k_eps^2/E_b = -0.030611); negative: True
+(5) delta = delta_0/1: max |D Psi_delta - F1 - e_delta| < 1e-4 on the cell, the disc and the theta layer: True ; observed ||grad e_delta||^2/delta = 71.07 ; e_delta = 0 at every sampled point with |p| > r_delta: True ; e_delta nonzero at some sampled point: True ; |Psi_delta| < 1e-10 on the seam: True ; Bloch mismatch at x = pi < 1e-10: True
+(5) delta = delta_0/3: max |D Psi_delta - F1 - e_delta| < 1e-4 on the cell, the disc and the theta layer: True ; observed ||grad e_delta||^2/delta = 70.9 ; e_delta = 0 at every sampled point with |p| > r_delta: True ; e_delta nonzero at some sampled point: True ; |Psi_delta| < 1e-10 on the seam: True ; Bloch mismatch at x = pi < 1e-10: True
+(5) delta = delta_0/10: max |D Psi_delta - F1 - e_delta| < 1e-4 on the cell, the disc and the theta layer: True ; observed ||grad e_delta||^2/delta = 70.71 ; e_delta = 0 at every sampled point with |p| > r_delta: True ; e_delta nonzero at some sampled point: True ; |Psi_delta| < 1e-10 on the seam: True ; Bloch mismatch at x = pi < 1e-10: True
+(5) delta = delta_0/30: max |D Psi_delta - F1 - e_delta| < 1e-4 on the cell, the disc and the theta layer: True ; observed ||grad e_delta||^2/delta = 70.41 ; e_delta = 0 at every sampled point with |p| > r_delta: True ; e_delta nonzero at some sampled point: True ; |Psi_delta| < 1e-10 on the seam: True ; Bloch mismatch at x = pi < 1e-10: True
+(6) at (0.10, 1.50): H = 0.452254i ; |D Psi_H - H| < 1e-5: True
+(6) at (-0.30, 2.20): H = 0.312500i ; |D Psi_H - H| < 1e-5: True
+(6) at (0.00, 1.20): H = 0.095492i ; |D Psi_H - H| < 1e-5: True
+(6) at (2.00, 1.80): H = 0.000000i ; |D Psi_H - H| < 1e-5: True
+(6) at (0.20, 0.90): H = 0.000000i ; |D Psi_H - H| < 1e-5: True

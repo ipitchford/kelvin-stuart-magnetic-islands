@@ -1,0 +1,8 @@
+# The versions that produced the reference outputs in identities/expected/ and float/expected/ (ENVIRONMENT.md).
+# python-flint (it bundles FLINT 3.6.0) for the ball-arithmetic constants, SymPy and mpmath for the exact
+# identities, NumPy and SciPy for the floating-point illustrations.
+python-flint==0.9.0
+sympy==1.14.0
+mpmath==1.3.0
+numpy==2.4.4
+scipy==1.17.1

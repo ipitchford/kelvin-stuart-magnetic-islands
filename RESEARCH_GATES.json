@@ -1,0 +1,423 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled 24 December 2026 for 0.1.0-candidate from the paper, REPORT.md, PRIOR_ART_SEARCH.md with its query log PRIOR_ART_QUERY_LOG.tsv (searches of 24 December 2026, 12:27–12:54 UTC), CLAIM_BINDING.md, the review record of the same day and the publisher's re-screen before release (14:46–14:54 UTC). It records scrutiny performed, not historical priority; a negative search is not proof of novelty. LLZ = S. Liao, Z. Lin, H. Zhu, On the stability and instability of Kelvin–Stuart cat's-eye flows, Invent. Math. 245 (2026) 1215–1376, doi:10.1007/s00222-026-01426-4; arXiv:2304.00264v4.",
+ "contributionMap": [
+  {
+   "claim": "Theorem A: for 0 < ε < 1 and α ∈ R \\ Z, the linearisation of planar ideal MHD at (0, φ_ε) has a solution e^{λt}(φ_*, ω_*) with λ > 0 and (φ_*, ω_*) ≠ 0 α-Bloch of finite energy",
+   "unit": "statement",
+   "paperLocation": "Section 1.2, Theorem A; proof in Sections 3–6",
+   "searches": [
+    {
+     "date": "2026-12-24",
+     "corpus": "the works citing LLZ: the OpenAlex list of 08:08 UTC (12 works; a fresh request at 12:29 UTC was refused with HTTP 429) and Semantic Scholar (7 works citing arXiv:2304.00264 at 12:29 UTC, none for the journal DOI), a union of 13 works, 12 of them read in full text and term-searched with each hit read in context; 24 December 2026, 12:27–12:54 UTC (PRIOR_ART_SEARCH.md, Section 4; every request in PRIOR_ART_QUERY_LOG.tsv)",
+     "query": "works citing LLZ; terms: magnetic island, Remark 7.1, Theorem 1.5, coalescence, Harris, odd, triple, MHD, Liao, Kelvin–Stuart"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "the arXiv API (titles, abstracts, authors, identifier lists and the December 2026 listings of math.AP, math-ph and physics.plasm-ph with keywords; positive controls passed), 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Section 5)",
+     "query": "Kelvin-Stuart; magnetic island(s) with instability or coalescence; coalescence instability; island coalescence; Harris (current) sheet with ideal or stability; current sheet with ideal MHD; cats eye with magnetic; Stuart vortices with MHD; tearing; magnetic island in math.AP, math-ph, math.DS; index theorem with MHD; Fadeev; X-point with ideal MHD and instability; modulational instability with MHD; sheared magnetic field; magnetic shear; magnetostatic instability; Grad-Shafranov; ideal MHD linear instability; author queries for Lin, Liao and Zhu"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "Crossref (record, update and relation checks, bibliographic queries), GitHub repository and code search, HAL, OSTI, the UNT digital library, the hexagonmath.org works index, Semantic Scholar (relevance search, 1 of 3 queries answered and 2 refused with HTTP 429; the about 170 works citing Finn and Kaw 1977, screened by title) and 6 web searches, 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Sections 6–10). The OpenAlex topic searches were not run (HTTP 429)",
+     "query": "Remark 7.1 of LLZ; odd-period, triple-period or modulational instability of magnetic islands; coalescence by energy or index methods; rigorous ideal stability of the Harris sheet; tearing in ideal dynamics; the Finn–Kaw, Pritchett–Wu, Bondeson and Fadeev literature"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "re-screen before release, 14:46–14:54 UTC (publisher): OpenAlex test call (HTTP 200; LLZ cited_by_count 12, as in the 08:08 list), then the citer list (HTTP 429, stopped); Semantic Scholar citations (HTTP 429, stopped); OpenCitations (0 citations recorded for the LLZ DOI); the arXiv listings of math.AP, physics.plasm-ph, math-ph and physics.flu-dyn (no listing day announced after 12:54 UTC; the newest, 24 Dec 2026, was screened: the 97 math.AP papers and 4 neighbour hits in full text, 175 titles and abstracts by terms)",
+     "query": "citations of LLZ (2304.00264, 00222-026-01426, Liao Lin Zhu); Kelvin–Stuart, Fadeev, cat's eye; magnetic island(s), coalescence; Harris or current sheet, null line; tearing, reconnection; Remark 7.1, multi-periodic, triple-periodic, modulational, odd period; index theorem, separable Hamiltonian, Lin–Zeng"
+    }
+   ],
+   "closestPriorWork": "LLZ Theorem 1.5(1) (double-periodic perturbations, α = 1/2 in Bloch terms) and LLZ Remark 7.1, which records odd periods as open; Tassi (Phys. Plasmas 32 (2025) 092115): energy–Casimir stability conditions on bounded domains; the coalescence studies of Finn and Kaw (1977), Pritchett and Wu (1979), Biskamp and Welter (1980) and Bondeson (1983), which treat neighbouring pairs by energy principles and numerics",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "no work treating modulational (Bloch) perturbations of the islands was located (PRIOR_ART_SEARCH.md, Section 12, C1) or found by the re-screen; the search is of limited scope and is not a proof of novelty"
+  },
+  {
+   "claim": "Corollary B: for 0 < ε < 1 and m ≥ 2 the linearisation on T_{2mπ} × R has at least m − 1 linearly independent real eigenfunctions of finite energy with positive eigenvalues, each satisfying the constraints of the energy spaces of LLZ, and n^−(Ã_{ε,m}|R(D_{ε,m})) ≥ m − 1; for odd m this answers LLZ Remark 7.1",
+   "unit": "statement",
+   "paperLocation": "Section 1.2, Corollary B; proof in Section 7",
+   "searches": [
+    {
+     "date": "2026-12-24",
+     "corpus": "the works citing LLZ: the OpenAlex list of 08:08 UTC (12 works; a fresh request at 12:29 UTC was refused with HTTP 429) and Semantic Scholar (7 works citing arXiv:2304.00264 at 12:29 UTC, none for the journal DOI), a union of 13 works, 12 of them read in full text and term-searched with each hit read in context; 24 December 2026, 12:27–12:54 UTC (PRIOR_ART_SEARCH.md, Section 4; every request in PRIOR_ART_QUERY_LOG.tsv)",
+     "query": "works citing LLZ; terms: magnetic island, Remark 7.1, Theorem 1.5, coalescence, Harris, odd, triple, MHD, Liao, Kelvin–Stuart"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "the arXiv API (titles, abstracts, authors, identifier lists and the December 2026 listings of math.AP, math-ph and physics.plasm-ph with keywords; positive controls passed), 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Section 5)",
+     "query": "Kelvin-Stuart; magnetic island(s) with instability or coalescence; coalescence instability; island coalescence; Harris (current) sheet with ideal or stability; current sheet with ideal MHD; cats eye with magnetic; Stuart vortices with MHD; tearing; magnetic island in math.AP, math-ph, math.DS; index theorem with MHD; Fadeev; X-point with ideal MHD and instability; modulational instability with MHD; sheared magnetic field; magnetic shear; magnetostatic instability; Grad-Shafranov; ideal MHD linear instability; author queries for Lin, Liao and Zhu"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "Crossref (record, update and relation checks, bibliographic queries), GitHub repository and code search, HAL, OSTI, the UNT digital library, the hexagonmath.org works index, Semantic Scholar (relevance search, 1 of 3 queries answered and 2 refused with HTTP 429; the about 170 works citing Finn and Kaw 1977, screened by title) and 6 web searches, 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Sections 6–10). The OpenAlex topic searches were not run (HTTP 429)",
+     "query": "Remark 7.1 of LLZ; odd-period, triple-period or modulational instability of magnetic islands; coalescence by energy or index methods; rigorous ideal stability of the Harris sheet; tearing in ideal dynamics; the Finn–Kaw, Pritchett–Wu, Bondeson and Fadeev literature"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "re-screen before release, 14:46–14:54 UTC (publisher): OpenAlex test call (HTTP 200; LLZ cited_by_count 12, as in the 08:08 list), then the citer list (HTTP 429, stopped); Semantic Scholar citations (HTTP 429, stopped); OpenCitations (0 citations recorded for the LLZ DOI); the arXiv listings of math.AP, physics.plasm-ph, math-ph and physics.flu-dyn (no listing day announced after 12:54 UTC; the newest, 24 Dec 2026, was screened: the 97 math.AP papers and 4 neighbour hits in full text, 175 titles and abstracts by terms)",
+     "query": "citations of LLZ (2304.00264, 00222-026-01426, Liao Lin Zhu); Kelvin–Stuart, Fadeev, cat's eye; magnetic island(s), coalescence; Harris or current sheet, null line; tearing, reconnection; Remark 7.1, multi-periodic, triple-periodic, modulational, odd period; index theorem, separable Hamiltonian, Lin–Zeng"
+    }
+   ],
+   "closestPriorWork": "LLZ Theorem 1.5(1), which is the case m = 2; LLZ Remark 7.1 (odd m open); Parker, Dewar and Johnson (Phys. Fluids B 2 (1990) 508–515): viscoresistive states with alternating large and small islands; Longcope and Strauss (Phys. Fluids B 5 (1993) 2858–2869): ideal linear instability of a class of force-free equilibria similar to coalescence",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the case m = 2 is LLZ Theorem 1.5(1) for 0 < ε < 1 (cited); for odd m and for m ≥ 3 no result was located"
+  },
+  {
+   "claim": "Theorem C: at ε = 0, for every α ∈ R \\ Z every element of the closure of the range of the transport operator vanishes on the null line y = 0, the energy form is positive definite on that closure and the α-Bloch linearisation is spectrally stable (growth at most like 1 + |t|³); n^−(Ã_{0,m}|R(D_{0,m})) = 0 for every m ≥ 1, and with LLZ Theorem 1.5(2) for the co-periodic sector the Harris sheet is spectrally stable under 2mπ-periodic perturbations for every m ≥ 1",
+   "unit": "statement",
+   "paperLocation": "Section 1.2, Theorem C; proof in Section 8 (Lemmas 8.1, 8.2)",
+   "searches": [
+    {
+     "date": "2026-12-24",
+     "corpus": "the works citing LLZ: the OpenAlex list of 08:08 UTC (12 works; a fresh request at 12:29 UTC was refused with HTTP 429) and Semantic Scholar (7 works citing arXiv:2304.00264 at 12:29 UTC, none for the journal DOI), a union of 13 works, 12 of them read in full text and term-searched with each hit read in context; 24 December 2026, 12:27–12:54 UTC (PRIOR_ART_SEARCH.md, Section 4; every request in PRIOR_ART_QUERY_LOG.tsv)",
+     "query": "works citing LLZ; terms: magnetic island, Remark 7.1, Theorem 1.5, coalescence, Harris, odd, triple, MHD, Liao, Kelvin–Stuart"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "the arXiv API (titles, abstracts, authors, identifier lists and the December 2026 listings of math.AP, math-ph and physics.plasm-ph with keywords; positive controls passed), 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Section 5)",
+     "query": "Kelvin-Stuart; magnetic island(s) with instability or coalescence; coalescence instability; island coalescence; Harris (current) sheet with ideal or stability; current sheet with ideal MHD; cats eye with magnetic; Stuart vortices with MHD; tearing; magnetic island in math.AP, math-ph, math.DS; index theorem with MHD; Fadeev; X-point with ideal MHD and instability; modulational instability with MHD; sheared magnetic field; magnetic shear; magnetostatic instability; Grad-Shafranov; ideal MHD linear instability; author queries for Lin, Liao and Zhu"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "Crossref (record, update and relation checks, bibliographic queries), GitHub repository and code search, HAL, OSTI, the UNT digital library, the hexagonmath.org works index, Semantic Scholar (relevance search, 1 of 3 queries answered and 2 refused with HTTP 429; the about 170 works citing Finn and Kaw 1977, screened by title) and 6 web searches, 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Sections 6–10). The OpenAlex topic searches were not run (HTTP 429)",
+     "query": "Remark 7.1 of LLZ; odd-period, triple-period or modulational instability of magnetic islands; coalescence by energy or index methods; rigorous ideal stability of the Harris sheet; tearing in ideal dynamics; the Finn–Kaw, Pritchett–Wu, Bondeson and Fadeev literature"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "re-screen before release, 14:46–14:54 UTC (publisher): OpenAlex test call (HTTP 200; LLZ cited_by_count 12, as in the 08:08 list), then the citer list (HTTP 429, stopped); Semantic Scholar citations (HTTP 429, stopped); OpenCitations (0 citations recorded for the LLZ DOI); the arXiv listings of math.AP, physics.plasm-ph, math-ph and physics.flu-dyn (no listing day announced after 12:54 UTC; the newest, 24 Dec 2026, was screened: the 97 math.AP papers and 4 neighbour hits in full text, 175 titles and abstracts by terms)",
+     "query": "citations of LLZ (2304.00264, 00222-026-01426, Liao Lin Zhu); Kelvin–Stuart, Fadeev, cat's eye; magnetic island(s), coalescence; Harris or current sheet, null line; tearing, reconnection; Remark 7.1, multi-periodic, triple-periodic, modulational, odd period; index theorem, separable Hamiltonian, Lin–Zeng"
+    }
+   ],
+   "closestPriorWork": "Zhai, Zhang and Zhao (Arch. Ration. Mech. Anal. 242 (2021) 1317–1394, Theorem 1.1, item 1): in a channel with walls the magnetic-potential coefficient on the null line is constant in time under linearised ideal MHD (the search checked only that b = tanh y on [−1, 1] meets their hypotheses); Yoshida and Morrison (arXiv:1303.0887): a Hamiltonian account of why ideal dynamics block tearing; Furth, Killeen and Rosenbluth (1963): resistive tearing of the sheet pinch; LLZ Theorem 1.5(2): co-periodic spectral stability",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "no rigorous ideal-stability theorem for the Harris sheet on R² or T × R was located (PRIOR_ART_SEARCH.md, Section 12, C3)"
+  },
+  {
+   "claim": "LLZ Theorem 1.5(1) holds for 0 < ε < 1; its statement also includes ε = 0, where the Harris sheet is spectrally stable under double-periodic perturbations. At ε = 0 the test function (3.40) of LLZ is cos(x/2) sech^{1/2} y, whose trace on y = 0 is cos(x/2), so it does not lie in the closure of R(D_{0,2})",
+   "unit": "identification",
+   "paperLocation": "Section 1.2 (after Theorem C), Remark 8.4 and Section 9",
+   "searches": [
+    {
+     "date": "2026-12-24",
+     "corpus": "the works citing LLZ: the OpenAlex list of 08:08 UTC (12 works; a fresh request at 12:29 UTC was refused with HTTP 429) and Semantic Scholar (7 works citing arXiv:2304.00264 at 12:29 UTC, none for the journal DOI), a union of 13 works, 12 of them read in full text and term-searched with each hit read in context; 24 December 2026, 12:27–12:54 UTC (PRIOR_ART_SEARCH.md, Section 4; every request in PRIOR_ART_QUERY_LOG.tsv)",
+     "query": "works citing LLZ; terms: magnetic island, Remark 7.1, Theorem 1.5, coalescence, Harris, odd, triple, MHD, Liao, Kelvin–Stuart"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "the arXiv API (titles, abstracts, authors, identifier lists and the December 2026 listings of math.AP, math-ph and physics.plasm-ph with keywords; positive controls passed), 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Section 5)",
+     "query": "Kelvin-Stuart; magnetic island(s) with instability or coalescence; coalescence instability; island coalescence; Harris (current) sheet with ideal or stability; current sheet with ideal MHD; cats eye with magnetic; Stuart vortices with MHD; tearing; magnetic island in math.AP, math-ph, math.DS; index theorem with MHD; Fadeev; X-point with ideal MHD and instability; modulational instability with MHD; sheared magnetic field; magnetic shear; magnetostatic instability; Grad-Shafranov; ideal MHD linear instability; author queries for Lin, Liao and Zhu"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "Crossref (record, update and relation checks, bibliographic queries), GitHub repository and code search, HAL, OSTI, the UNT digital library, the hexagonmath.org works index, Semantic Scholar (relevance search, 1 of 3 queries answered and 2 refused with HTTP 429; the about 170 works citing Finn and Kaw 1977, screened by title) and 6 web searches, 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Sections 6–10). The OpenAlex topic searches were not run (HTTP 429)",
+     "query": "Remark 7.1 of LLZ; odd-period, triple-period or modulational instability of magnetic islands; coalescence by energy or index methods; rigorous ideal stability of the Harris sheet; tearing in ideal dynamics; the Finn–Kaw, Pritchett–Wu, Bondeson and Fadeev literature"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "re-screen before release, 14:46–14:54 UTC (publisher): OpenAlex test call (HTTP 200; LLZ cited_by_count 12, as in the 08:08 list), then the citer list (HTTP 429, stopped); Semantic Scholar citations (HTTP 429, stopped); OpenCitations (0 citations recorded for the LLZ DOI); the arXiv listings of math.AP, physics.plasm-ph, math-ph and physics.flu-dyn (no listing day announced after 12:54 UTC; the newest, 24 Dec 2026, was screened: the 97 math.AP papers and 4 neighbour hits in full text, 175 titles and abstracts by terms)",
+     "query": "citations of LLZ (2304.00264, 00222-026-01426, Liao Lin Zhu); Kelvin–Stuart, Fadeev, cat's eye; magnetic island(s), coalescence; Harris or current sheet, null line; tearing, reconnection; Remark 7.1, multi-periodic, triple-periodic, modulational, odd period; index theorem, separable Hamiltonian, Lin–Zeng"
+    }
+   ],
+   "closestPriorWork": "no source located discusses ε = 0 (PRIOR_ART_SEARCH.md, Section 12, C2): Choi (arXiv:2609.14366) restates the theorem for perturbations of twice the period, and Tassi (2025) for a > 1 in that paper's parametrisation, that is 0 < ε < 1; Crossref lists no update or relation record for the journal version",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "stated neutrally, as the paper states it"
+  },
+  {
+   "claim": "a proof of LLZ Theorem 1.5(1) for 0 < ε < 1 that does not use the test function (3.40), the identity (3.41), Lemma 3.10 or Corollaries 3.5–3.6 of LLZ",
+   "unit": "proof",
+   "paperLocation": "Sections 3–7 with m = 2, α = 1/2; the table of Section 9",
+   "searches": [
+    {
+     "date": "2026-12-24",
+     "corpus": "the works citing LLZ: the OpenAlex list of 08:08 UTC (12 works; a fresh request at 12:29 UTC was refused with HTTP 429) and Semantic Scholar (7 works citing arXiv:2304.00264 at 12:29 UTC, none for the journal DOI), a union of 13 works, 12 of them read in full text and term-searched with each hit read in context; 24 December 2026, 12:27–12:54 UTC (PRIOR_ART_SEARCH.md, Section 4; every request in PRIOR_ART_QUERY_LOG.tsv)",
+     "query": "works citing LLZ; terms: magnetic island, Remark 7.1, Theorem 1.5, coalescence, Harris, odd, triple, MHD, Liao, Kelvin–Stuart"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "the arXiv API (titles, abstracts, authors, identifier lists and the December 2026 listings of math.AP, math-ph and physics.plasm-ph with keywords; positive controls passed), 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Section 5)",
+     "query": "Kelvin-Stuart; magnetic island(s) with instability or coalescence; coalescence instability; island coalescence; Harris (current) sheet with ideal or stability; current sheet with ideal MHD; cats eye with magnetic; Stuart vortices with MHD; tearing; magnetic island in math.AP, math-ph, math.DS; index theorem with MHD; Fadeev; X-point with ideal MHD and instability; modulational instability with MHD; sheared magnetic field; magnetic shear; magnetostatic instability; Grad-Shafranov; ideal MHD linear instability; author queries for Lin, Liao and Zhu"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "Crossref (record, update and relation checks, bibliographic queries), GitHub repository and code search, HAL, OSTI, the UNT digital library, the hexagonmath.org works index, Semantic Scholar (relevance search, 1 of 3 queries answered and 2 refused with HTTP 429; the about 170 works citing Finn and Kaw 1977, screened by title) and 6 web searches, 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Sections 6–10). The OpenAlex topic searches were not run (HTTP 429)",
+     "query": "Remark 7.1 of LLZ; odd-period, triple-period or modulational instability of magnetic islands; coalescence by energy or index methods; rigorous ideal stability of the Harris sheet; tearing in ideal dynamics; the Finn–Kaw, Pritchett–Wu, Bondeson and Fadeev literature"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "re-screen before release, 14:46–14:54 UTC (publisher): OpenAlex test call (HTTP 200; LLZ cited_by_count 12, as in the 08:08 list), then the citer list (HTTP 429, stopped); Semantic Scholar citations (HTTP 429, stopped); OpenCitations (0 citations recorded for the LLZ DOI); the arXiv listings of math.AP, physics.plasm-ph, math-ph and physics.flu-dyn (no listing day announced after 12:54 UTC; the newest, 24 Dec 2026, was screened: the 97 math.AP papers and 4 neighbour hits in full text, 175 titles and abstracts by terms)",
+     "query": "citations of LLZ (2304.00264, 00222-026-01426, Liao Lin Zhu); Kelvin–Stuart, Fadeev, cat's eye; magnetic island(s), coalescence; Harris or current sheet, null line; tearing, reconnection; Remark 7.1, multi-periodic, triple-periodic, modulational, odd period; index theorem, separable Hamiltonian, Lin–Zeng"
+    }
+   ],
+   "closestPriorWork": "the published proof (LLZ Section 7.2); the companion release (Anonymous 2026, doi:10.5281/zenodo.25600802, Section 5), cited in Section 9 of the paper for the steps of that proof that it found incomplete for ε > 0 in the Euler setting",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "no alternative proof or follow-up of Theorem 1.5(1) was located (C2)"
+  },
+  {
+   "claim": "the translation mode of the islands twisted by the Bloch phase across the line through the X-points, F_α = e^{iπα sgn x} τ_ε, as an admissible direction: in the closure of the range of the field-line transport operator (explicit approximate potentials) but not in the range (its only Bloch-compatible potential has logarithmically divergent energy at the separatrix), completed by a bump in the range",
+   "unit": "method",
+   "paperLocation": "Sections 4–6; Proposition 5.1, Remark 5.4, Lemma 6.1",
+   "searches": [
+    {
+     "date": "2026-12-24",
+     "corpus": "the works citing LLZ: the OpenAlex list of 08:08 UTC (12 works; a fresh request at 12:29 UTC was refused with HTTP 429) and Semantic Scholar (7 works citing arXiv:2304.00264 at 12:29 UTC, none for the journal DOI), a union of 13 works, 12 of them read in full text and term-searched with each hit read in context; 24 December 2026, 12:27–12:54 UTC (PRIOR_ART_SEARCH.md, Section 4; every request in PRIOR_ART_QUERY_LOG.tsv)",
+     "query": "works citing LLZ; terms: magnetic island, Remark 7.1, Theorem 1.5, coalescence, Harris, odd, triple, MHD, Liao, Kelvin–Stuart"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "the arXiv API (titles, abstracts, authors, identifier lists and the December 2026 listings of math.AP, math-ph and physics.plasm-ph with keywords; positive controls passed), 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Section 5)",
+     "query": "Kelvin-Stuart; magnetic island(s) with instability or coalescence; coalescence instability; island coalescence; Harris (current) sheet with ideal or stability; current sheet with ideal MHD; cats eye with magnetic; Stuart vortices with MHD; tearing; magnetic island in math.AP, math-ph, math.DS; index theorem with MHD; Fadeev; X-point with ideal MHD and instability; modulational instability with MHD; sheared magnetic field; magnetic shear; magnetostatic instability; Grad-Shafranov; ideal MHD linear instability; author queries for Lin, Liao and Zhu"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "Crossref (record, update and relation checks, bibliographic queries), GitHub repository and code search, HAL, OSTI, the UNT digital library, the hexagonmath.org works index, Semantic Scholar (relevance search, 1 of 3 queries answered and 2 refused with HTTP 429; the about 170 works citing Finn and Kaw 1977, screened by title) and 6 web searches, 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Sections 6–10). The OpenAlex topic searches were not run (HTTP 429)",
+     "query": "Remark 7.1 of LLZ; odd-period, triple-period or modulational instability of magnetic islands; coalescence by energy or index methods; rigorous ideal stability of the Harris sheet; tearing in ideal dynamics; the Finn–Kaw, Pritchett–Wu, Bondeson and Fadeev literature"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "re-screen before release, 14:46–14:54 UTC (publisher): OpenAlex test call (HTTP 200; LLZ cited_by_count 12, as in the 08:08 list), then the citer list (HTTP 429, stopped); Semantic Scholar citations (HTTP 429, stopped); OpenCitations (0 citations recorded for the LLZ DOI); the arXiv listings of math.AP, physics.plasm-ph, math-ph and physics.flu-dyn (no listing day announced after 12:54 UTC; the newest, 24 Dec 2026, was screened: the 97 math.AP papers and 4 neighbour hits in full text, 175 titles and abstracts by terms)",
+     "query": "citations of LLZ (2304.00264, 00222-026-01426, Liao Lin Zhu); Kelvin–Stuart, Fadeev, cat's eye; magnetic island(s), coalescence; Harris or current sheet, null line; tearing, reconnection; Remark 7.1, multi-periodic, triple-periodic, modulational, odd period; index theorem, separable Hamiltonian, Lin–Zeng"
+    }
+   ],
+   "closestPriorWork": "the companion release (Anonymous 2026, doi:10.5281/zenodo.25600802) twists the translation mode for the Euler problem of the same family, where the admissible directions are not constrained by transport along field lines; LLZ Section 7 uses a test function inherited from the Euler case, odd about x = π along field lines, which their Remark 7.1 records does not belong to R(D_{ε,3}); Chen, Dai, Lin and Wang (arXiv:2612.34232) reuse LLZ's Euler argument for β-plane flows",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the twist is that of the companion release (cited); its use in MHD, where an admissible direction must lie in the closure of the range of the transport operator, was not located (PRIOR_ART_SEARCH.md, Section 12, C4(a))"
+  },
+  {
+   "claim": "the reduction, through the index theorem of Lin and Zeng, to a negative direction of the energy form on the range of the transport operator, with the hypotheses (G1)–(G4) verified in Bloch spaces",
+   "unit": "method",
+   "paperLocation": "Section 2.4; Lemma 3.1",
+   "searches": [
+    {
+     "date": "2026-12-24",
+     "corpus": "the works citing LLZ: the OpenAlex list of 08:08 UTC (12 works; a fresh request at 12:29 UTC was refused with HTTP 429) and Semantic Scholar (7 works citing arXiv:2304.00264 at 12:29 UTC, none for the journal DOI), a union of 13 works, 12 of them read in full text and term-searched with each hit read in context; 24 December 2026, 12:27–12:54 UTC (PRIOR_ART_SEARCH.md, Section 4; every request in PRIOR_ART_QUERY_LOG.tsv)",
+     "query": "works citing LLZ; terms: magnetic island, Remark 7.1, Theorem 1.5, coalescence, Harris, odd, triple, MHD, Liao, Kelvin–Stuart"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "the arXiv API (titles, abstracts, authors, identifier lists and the December 2026 listings of math.AP, math-ph and physics.plasm-ph with keywords; positive controls passed), 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Section 5)",
+     "query": "Kelvin-Stuart; magnetic island(s) with instability or coalescence; coalescence instability; island coalescence; Harris (current) sheet with ideal or stability; current sheet with ideal MHD; cats eye with magnetic; Stuart vortices with MHD; tearing; magnetic island in math.AP, math-ph, math.DS; index theorem with MHD; Fadeev; X-point with ideal MHD and instability; modulational instability with MHD; sheared magnetic field; magnetic shear; magnetostatic instability; Grad-Shafranov; ideal MHD linear instability; author queries for Lin, Liao and Zhu"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "Crossref (record, update and relation checks, bibliographic queries), GitHub repository and code search, HAL, OSTI, the UNT digital library, the hexagonmath.org works index, Semantic Scholar (relevance search, 1 of 3 queries answered and 2 refused with HTTP 429; the about 170 works citing Finn and Kaw 1977, screened by title) and 6 web searches, 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Sections 6–10). The OpenAlex topic searches were not run (HTTP 429)",
+     "query": "Remark 7.1 of LLZ; odd-period, triple-period or modulational instability of magnetic islands; coalescence by energy or index methods; rigorous ideal stability of the Harris sheet; tearing in ideal dynamics; the Finn–Kaw, Pritchett–Wu, Bondeson and Fadeev literature"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "re-screen before release, 14:46–14:54 UTC (publisher): OpenAlex test call (HTTP 200; LLZ cited_by_count 12, as in the 08:08 list), then the citer list (HTTP 429, stopped); Semantic Scholar citations (HTTP 429, stopped); OpenCitations (0 citations recorded for the LLZ DOI); the arXiv listings of math.AP, physics.plasm-ph, math-ph and physics.flu-dyn (no listing day announced after 12:54 UTC; the newest, 24 Dec 2026, was screened: the 97 math.AP papers and 4 neighbour hits in full text, 175 titles and abstracts by terms)",
+     "query": "citations of LLZ (2304.00264, 00222-026-01426, Liao Lin Zhu); Kelvin–Stuart, Fadeev, cat's eye; magnetic island(s), coalescence; Harris or current sheet, null line; tearing, reconnection; Remark 7.1, multi-periodic, triple-periodic, modulational, odd period; index theorem, separable Hamiltonian, Lin–Zeng"
+    }
+   ],
+   "closestPriorWork": "LLZ (the separable Hamiltonian structure, Lemma 3.1 and Section 7); Lin and Zeng, Comm. Pure Appl. Math. 75 (2022) 2511–2572, Theorem 2.1 with Remark 2.2, and Mem. Amer. Math. Soc. 275 (2022), no. 1347",
+   "verdict": "known-cited",
+   "verdictNote": "the framework is LLZ's and the index theorem is Lin and Zeng's; both are credited in the paper"
+  },
+  {
+   "claim": "at ε = 0: zero trace on the null line of the closure of the range, in the Bloch spaces and in the periodic energy spaces of LLZ, and the half-line identity for −∂_y² − 2 sech² y with zero trace",
+   "unit": "method",
+   "paperLocation": "Section 8 (Lemmas 8.1, 8.2; remark on flux freezing)",
+   "searches": [
+    {
+     "date": "2026-12-24",
+     "corpus": "the works citing LLZ: the OpenAlex list of 08:08 UTC (12 works; a fresh request at 12:29 UTC was refused with HTTP 429) and Semantic Scholar (7 works citing arXiv:2304.00264 at 12:29 UTC, none for the journal DOI), a union of 13 works, 12 of them read in full text and term-searched with each hit read in context; 24 December 2026, 12:27–12:54 UTC (PRIOR_ART_SEARCH.md, Section 4; every request in PRIOR_ART_QUERY_LOG.tsv)",
+     "query": "works citing LLZ; terms: magnetic island, Remark 7.1, Theorem 1.5, coalescence, Harris, odd, triple, MHD, Liao, Kelvin–Stuart"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "the arXiv API (titles, abstracts, authors, identifier lists and the December 2026 listings of math.AP, math-ph and physics.plasm-ph with keywords; positive controls passed), 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Section 5)",
+     "query": "Kelvin-Stuart; magnetic island(s) with instability or coalescence; coalescence instability; island coalescence; Harris (current) sheet with ideal or stability; current sheet with ideal MHD; cats eye with magnetic; Stuart vortices with MHD; tearing; magnetic island in math.AP, math-ph, math.DS; index theorem with MHD; Fadeev; X-point with ideal MHD and instability; modulational instability with MHD; sheared magnetic field; magnetic shear; magnetostatic instability; Grad-Shafranov; ideal MHD linear instability; author queries for Lin, Liao and Zhu"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "Crossref (record, update and relation checks, bibliographic queries), GitHub repository and code search, HAL, OSTI, the UNT digital library, the hexagonmath.org works index, Semantic Scholar (relevance search, 1 of 3 queries answered and 2 refused with HTTP 429; the about 170 works citing Finn and Kaw 1977, screened by title) and 6 web searches, 12:29–12:48 UTC (PRIOR_ART_SEARCH.md, Sections 6–10). The OpenAlex topic searches were not run (HTTP 429)",
+     "query": "Remark 7.1 of LLZ; odd-period, triple-period or modulational instability of magnetic islands; coalescence by energy or index methods; rigorous ideal stability of the Harris sheet; tearing in ideal dynamics; the Finn–Kaw, Pritchett–Wu, Bondeson and Fadeev literature"
+    },
+    {
+     "date": "2026-12-24",
+     "corpus": "re-screen before release, 14:46–14:54 UTC (publisher): OpenAlex test call (HTTP 200; LLZ cited_by_count 12, as in the 08:08 list), then the citer list (HTTP 429, stopped); Semantic Scholar citations (HTTP 429, stopped); OpenCitations (0 citations recorded for the LLZ DOI); the arXiv listings of math.AP, physics.plasm-ph, math-ph and physics.flu-dyn (no listing day announced after 12:54 UTC; the newest, 24 Dec 2026, was screened: the 97 math.AP papers and 4 neighbour hits in full text, 175 titles and abstracts by terms)",
+     "query": "citations of LLZ (2304.00264, 00222-026-01426, Liao Lin Zhu); Kelvin–Stuart, Fadeev, cat's eye; magnetic island(s), coalescence; Harris or current sheet, null line; tearing, reconnection; Remark 7.1, multi-periodic, triple-periodic, modulational, odd period; index theorem, separable Hamiltonian, Lin–Zeng"
+    }
+   ],
+   "closestPriorWork": "flux freezing on the null line in ideal MHD (classical); Zhai, Zhang and Zhao (2021, Theorem 1.1, item 1) for a channel; Yoshida and Morrison (arXiv:1303.0887): the helical-flux Casimir",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the physical fact is classical and cited; the trace lemma in the energy spaces of LLZ and the half-line identity are proved in the paper"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "S. Liao, Z. Lin, H. Zhu, On the stability and instability of Kelvin–Stuart cat's-eye flows, Invent. Math. 245 (2026) 1215–1376, doi:10.1007/s00222-026-01426-4; arXiv:2304.00264v4",
+   "usedFor": "the framework, Theorem 1.5, Remark 7.1 and the steps of the proof of Theorem 1.5(1) that Section 9 of the paper compares",
+   "readWhat": "lines 234–247 (history), 329–332 (Theorem 1.5), 6436–6503 (proof of Theorem 1.5(1)) and 6505–6510 (Remark 7.1) of a text extraction of arXiv v4 (PRIOR_ART_SEARCH.md, Section 1); the paper uses LLZ (1.8), (2.63)–(2.64), (3.7), (3.40), (3.41), (7.2), (7.3), (7.6), (7.7), Lemmas 3.1 and 3.10, Theorem 1.5(2) and Section 7.2",
+   "evidenceLocator": "https://arxiv.org/abs/2304.00264v4",
+   "date": "2026-12-24"
+  },
+  {
+   "citation": "E. Tassi, Linear stability of equilibria with magnetic island chains according to a reduced four-field model and to Hall incompressible magnetohydrodynamics, Phys. Plasmas 32 (2025) 092115, doi:10.1063/5.0283962 (text: HAL hal-05294935)",
+   "usedFor": "the only citer of LLZ about MHD islands: how it restates Theorem 1.5(1) and what it proves",
+   "readWhat": "full text (2294 lines), term-searched; lines 61–65, 87–88, 814, 1126–1127, 1655–1675 used",
+   "evidenceLocator": "https://hal.science/hal-05294935",
+   "date": "2026-12-24"
+  },
+  {
+   "citation": "H. Choi, Linear and nonlinear instability in two-dimensional inertial magnetohydrodynamics, arXiv:2609.14366",
+   "usedFor": "how a citer restates LLZ's island result; index computations in MHD",
+   "readWhat": "full text (2055 lines), term-searched; lines 62–66, 116 and 1241–1245 used",
+   "evidenceLocator": "https://arxiv.org/abs/2609.14366",
+   "date": "2026-12-24"
+  },
+  {
+   "citation": "the other ten works citing LLZ read in full text: arXiv:2612.34232 (Chen, Dai, Lin, Wang), 2305.11150 (Drivas, Ginsberg), 2310.10075v5 (Lin, Wang, Wu), 2607.25836 (Feola, Franzoi, Montalto, Peña), 2601.23040 (Cao-Labora, Colombo, Dolce, Ventura), 2509.18070 (Colombo, Dolce, Montalto, Ventura), 2605.01491 (Li, Song, Zhou), 2408.15598 (Wang), 2402.18229 (Ren, Zhang), 2311.06885 (Castro, Lear)",
+   "usedFor": "whether any citer resolves Remark 7.1, restates Theorem 1.5(1) or discusses ε = 0",
+   "readWhat": "full texts, term-searched, every hit read in context (PRIOR_ART_SEARCH.md, Sections 4.2 and 4.3); none concerns LLZ Section 7",
+   "evidenceLocator": "PRIOR_ART_SEARCH.md, Section 4",
+   "date": "2026-12-24"
+  },
+  {
+   "citation": "C. Zhai, Z. Zhang, W. Zhao, Long time behavior of Alfvén waves in a flowing plasma: generation of the magnetic island, Arch. Ration. Mech. Anal. 242 (2021) 1317–1394, doi:10.1007/s00205-021-01706-8; arXiv:1809.08544",
+   "usedFor": "related work on the frozen magnetic potential on the null line (cited in Section 1.2 of the paper)",
+   "readWhat": "the setting and hypotheses (lines 16, 28, 58, 169–172) and Theorem 1.1 (lines 176–200), item 1 (lines 178–185); the proofs and the wavenumber range were not checked",
+   "evidenceLocator": "https://arxiv.org/abs/1809.08544",
+   "date": "2026-12-24"
+  },
+  {
+   "citation": "Z. Yoshida, P. J. Morrison, Unfreezing Casimir invariants: singular perturbations giving rise to forbidden instabilities, arXiv:1303.0887",
+   "usedFor": "tearing is excluded in ideal dynamics (cited in Section 1.2 of the paper)",
+   "readWhat": "full text (984 lines); lines 57–64 and 700–716 used",
+   "evidenceLocator": "https://arxiv.org/abs/1303.0887",
+   "date": "2026-12-24"
+  },
+  {
+   "citation": "J. M. Finn, P. K. Kaw, Coalescence instability of magnetic islands, Phys. Fluids 20 (1977) 72–78, doi:10.1063/1.861709; read as the PPPL report of March 1976, OSTI 7364034",
+   "usedFor": "the classical energy-principle treatment of coalescence and its small-ε heuristic",
+   "readWhat": "OCR text of the report in full (2317 lines); lines 981–982, 1818–1860 and 2053–2057 used",
+   "evidenceLocator": "https://www.osti.gov/biblio/7364034",
+   "date": "2026-12-24"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "only a lower bound, m − 1, on the number of unstable modes for period 2mπ; the exact count is not claimed",
+   "closingQuestion": "Does a known result give an upper bound on n^−(Ã_{ε,m}|R(D_{ε,m})) for ε > 0?",
+   "triedOrSearched": "LLZ derive counts from (3.41) and Corollaries 3.5–3.6; Section 9 of the paper leaves open whether those counts hold for ε > 0, because their basis does not hold for ε > 0 (companion release, Section 5)",
+   "estimatedCost": "research (an upper bound for the negative index on the range)",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "stated as not claimed in the paper, README and REPORT.md"
+  },
+  {
+   "limitation": "growth rates are not given",
+   "closingQuestion": "Can the size of λ be bounded from the explicit direction?",
+   "triedOrSearched": "the index theorem gives existence only; the approximation constant of Proposition 5.1 carries the factor ε^−2 (remark after the proof of Theorem A)",
+   "estimatedCost": "research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "the paper makes no claim about the size of λ"
+  },
+  {
+   "limitation": "linear (spectral) results only; nonlinear instability is not claimed",
+   "closingQuestion": "Does a known linear-to-nonlinear instability result apply to ideal MHD here?",
+   "triedOrSearched": "not attempted; LLZ also state linear results",
+   "estimatedCost": "research (weeks)",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "stated on every public text"
+  },
+  {
+   "limitation": "the index theorem of Lin and Zeng is a trusted input, in the form of LLZ Lemma 3.1; Remark 2.2 of their paper, used for (G4), refers to Remark 2.3 of their memoir",
+   "closingQuestion": "Is the cited form of the theorem, with (G4) for finite-dimensional kernels, proved in the sources?",
+   "triedOrSearched": "the paper verifies (G1)–(G4) in the Bloch spaces (Lemma 3.1) and cites Lin and Zeng, Comm. Pure Appl. Math. 75 (2022), Theorem 2.1 and Remark 2.2",
+   "estimatedCost": "about two hours of specialist reading of the memoir",
+   "cheap": true,
+   "decision": "OPEN",
+   "reasonOpen": "a cited theorem, stated as a trusted input on the page and in REPORT.md",
+   "whyNotClosedNow": "the candidate is frozen and its review finished before release; the reading would not change a claim of the paper, and it is listed as a next project"
+  },
+  {
+   "limitation": "the co-periodic sector at ε = 0 rests on LLZ Theorem 1.5(2)",
+   "closingQuestion": "Can that sector be settled without LLZ Theorem 1.5(2)?",
+   "triedOrSearched": "the paper shows directly that n^−(Ã_0|R(D_0)) = 0 there, and its energy argument (remark after the proof of Theorem C) excludes growing eigenmodes for every period without (G3)",
+   "estimatedCost": "research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "spectral stability in that sector is cited; exponential growth is excluded independently"
+  },
+  {
+   "limitation": "whether the counts that LLZ derive from (3.41) and Corollaries 3.5–3.6 hold for ε > 0 is not decided",
+   "closingQuestion": "Do the counts follow from the directions given here together with an upper bound?",
+   "triedOrSearched": "Section 9 of the paper",
+   "estimatedCost": "research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "outside the claims of the paper; stated in Section 9 and REPORT.md"
+  },
+  {
+   "limitation": "the floating-point illustrations have no rigorous control of rounding or discretisation",
+   "closingQuestion": "Does any proof use them?",
+   "triedOrSearched": "no: the paper's Section 10 and CLAIM_BINDING.md mark them as illustrations; the constants that proofs use are checked in ball arithmetic and the identities in exact arithmetic",
+   "estimatedCost": "none",
+   "cheap": true,
+   "decision": "CLOSED"
+  },
+  {
+   "limitation": "the literature search is of limited scope: the OpenAlex topic searches were not run and its citer list could not be refreshed (HTTP 429), two of three Semantic Scholar relevance queries and the citer refresh were refused (HTTP 429), Pellat (1982) was not located, the John Trevor Stuart memoir was not read in full, and textbooks were not consulted",
+   "closingQuestion": "Would the OpenAlex topic searches and citer list, after the budget reset, find a resolution of Remark 7.1?",
+   "triedOrSearched": "partial substitutes: Semantic Scholar, Crossref and arXiv queries, the arXiv listings, and the re-screen before release (no arXiv listing day after 12:54 UTC; OpenAlex counts 12 citers, as at 08:08)",
+   "estimatedCost": "minutes after the OpenAlex budget resets (22:11 UTC)",
+   "cheap": true,
+   "decision": "OPEN",
+   "reasonOpen": "the provider refused; disclosed here and in PRIOR_ART_SEARCH.md, Section 13",
+   "whyNotClosedNow": "the refusal was a daily budget limit that resets after the release; it was not worked around, and the gap is disclosed"
+  },
+  {
+   "limitation": "not peer reviewed; not formally verified in a proof assistant",
+   "closingQuestion": "Has an independent specialist or a proof assistant checked the proofs?",
+   "triedOrSearched": "internal checking and an AI-assisted adversarial review in two rounds",
+   "estimatedCost": "weeks to months",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "stated on every public text"
+  }
+ ],
+ "review": {
+  "kind": "AI-assisted adversarial review (not peer review)",
+  "date": "2026-12-24",
+  "record": "AI-assisted adversarial review in two rounds on 24 December 2026. Round 1 found five minor points in the mathematics, all fixed. Round 2 found nothing in the mathematics, and six issues in the programs and their documentation, all fixed and covered by negative controls. Internally checked; not peer reviewed; not formally verified.",
+  "rounds": [
+   "Round 1 (draft of 24 December 2026, 13:37 UTC): no critical or major findings; five minor findings on the proofs (Proposition 5.1, Remark 5.4, the constant k_1 in Theorem A, the count in Corollary B, the zero trace in the periodic spaces for Theorem C), all addressed (REPORT.md, Section 6)",
+   "Round 2 (paper, programs and documentation, 13:58 UTC): no findings on the mathematics; five major and one minor finding on the programs and their documentation, all addressed and covered by negative controls and comparator self-test cases (REPORT.md, Section 6)"
+  ],
+  "afterReview": "the paper changed after round 2 only in Section 10 (the list of checks, to match the programs); the changes made in response to round 2 were not reviewed again and are exercised by the negative controls, the comparator self-test and the replay"
+ },
+ "rescreen": {
+  "by": "publisher (Stage A)",
+  "date": "2026-12-24",
+  "window": "after the lead's search of 12:27–12:54 UTC",
+  "ran": "14:46:16–14:54:49 UTC",
+  "outcome": "no overlap: nothing settles LLZ Remark 7.1, proves instability of the islands for odd periods or modulational perturbations, gives another proof of LLZ Theorem 1.5(1), or treats the spectral stability of the Harris sheet in the energy spaces of LLZ; no new citer of LLZ was found",
+  "listingDaysSince1254": "none in math.AP, physics.plasm-ph, math-ph or physics.flu-dyn",
+  "fullTexts": "the 97 math.AP papers of 24 Dec 2026 and 4 neighbour hits: 101 PDFs, all complete at download (Content-Length, %PDF-, %%EOF); no citation of LLZ; 12 texts hit other terms, all unrelated",
+  "refusals": "OpenAlex citer list HTTP 429 at 14:46:19 (daily budget, resets 22:11 UTC); Semantic Scholar citations HTTP 429 at 14:46:20; neither retried"
+ },
+ "extensionScout": {
+  "by": "publisher, compiled from the frozen paper (the remark after Theorem A, Sections 8 and 9) and REPORT.md (Sections 1, 3 and 8): the extensions the package records as done or left open; no new work at release",
+  "date": "2026-12-24",
+  "proposals": [
+   "instability under every modulational and every multi-periodic perturbation, not only the double-periodic one",
+   "a proof of the double-periodic case that avoids the steps of the published proof found incomplete for ε > 0",
+   "the endpoint ε = 0: stability of the Harris sheet in the same spaces",
+   "exact counts of unstable modes (an upper bound on the negative index)",
+   "growth rates",
+   "nonlinear instability",
+   "a reading of Remark 2.3 of the Lin–Zeng memoir, for the form of (G4) used"
+  ],
+  "actions": [
+   "done: Theorem A and Corollary B",
+   "done: Corollary B with m = 2 and Section 9",
+   "done: Theorem C",
+   "not done: stated as not claimed",
+   "not done: stated as not claimed",
+   "not done: stated as not claimed",
+   "not done: listed as a next project; the theorem is a stated trusted input"
+  ]
+ }
+}

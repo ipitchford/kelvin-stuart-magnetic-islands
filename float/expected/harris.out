@@ -1,0 +1,5 @@
+FLOAT ILLUSTRATION (not a certificate): eps = 0 (Harris sheet)
+(H1) L   10: lowest eigenvalue on (-L, L) = -1.00000 (whole-line value -1) ; on (0, L) with u(0) = 0: lowest eigenvalue = 0.03039, positive: True
+(H1) L   20: lowest eigenvalue on (-L, L) = -1.00000 (whole-line value -1) ; on (0, L) with u(0) = 0: lowest eigenvalue = 0.00683, positive: True
+(H1) L   40: lowest eigenvalue on (-L, L) = -1.00000 (whole-line value -1) ; on (0, L) with u(0) = 0: lowest eigenvalue = 0.00162, positive: True
+(H2) <A_0 psi, psi> = -12.337006 ; -5 pi^2/4 = -12.337006 ; trace on y = 0 is cos(x/2): max |psi(x, 0)| = 1.000000

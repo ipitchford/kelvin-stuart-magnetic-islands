@@ -1,0 +1,29 @@
+K1 u_K = [0.42066319670561649459 +/- 4.19e-21]
+K1 u_K > 0.42                                                                          PASS
+K2 2 sinh^2(1/4) = [0.12762596520638078523 +/- 3.78e-21]
+K2 2 sinh^2(1/4) > 1/16                                                                PASS
+K3 2 sinh^2(1) - 2 = [0.76219569108363145956 +/- 2.22e-21]
+K3 2 sinh^2(1) - 2 > 1/16                                                              PASS
+K4 cosh 1 - 1 < 1                                                                      PASS
+K4 sinh 1 < 1.2                                                                        PASS
+K4 1.2 sqrt 2 < 1.7                                                                    PASS
+K5 e^2 > 4 (so cosh y - 1 >= e^{|y|}/4 and g' <= 2/(e^{2|y|}/16) = 32 e^{-2|y|} for |y| >= 2) PASS
+K6 sinh 1/(cosh 3 + 1) = [0.10618332888121559324 +/- 9.15e-22]
+K6 sinh 1/(cosh 3 + 1) > 0.1                                                           PASS
+K7 k_1 = [0.21477025895743503836 +/- 3.29e-21]  (imaginary part 0)
+K7 k_1 > 0.2                                                                           PASS
+K8 (128/(15 pi^2)) k_1^2 = [0.039881110860105137918 +/- 4.93e-22]
+K8 (128/(15 pi^2)) k_1^2 > 0.034                                                       PASS
+K9 int |grad b|^2 = [4.6263770630106368526 +/- 2.14e-20]  minus 15 pi^2/32: [+/- 1.68e-36]
+K9 |int |grad b|^2 - 15 pi^2/32| < 1e-25                                               PASS
+K10 int_1^3 sin^2(pi (y-1)/2) dy = [1.0000000000000000000 +/- 3e-25]
+K10 |int_1^3 sin^2(pi (y-1)/2) dy - 1| < 1e-20                                         PASS
+K10 1/(cosh 3 + 1) > 0.09                                                              PASS
+K10 (128/(15 pi^2)) 0.09^2 = [0.0070033202133583867622 +/- 9.50e-25]
+K10 (128/(15 pi^2)) 0.09^2 > 0.0070                                                    PASS
+K11 imaginary parts of the 6 quadratures contain 0 and are < 1e-20                     PASS
+N1 control: k_1 > 0.215 is not certified                                               PASS
+N2 control: u_K > 0.421 is not certified                                               PASS
+N3 control: imaginary part 1e-30 x fails the test of K11                               PASS
+18 of 18 decisions pass
+OVERALL constants: PASS

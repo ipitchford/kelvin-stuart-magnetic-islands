@@ -1,0 +1,475 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Anonymous},pdftitle={Multi-periodic and modulational instability of Kelvin\textendash Stuart magnetic islands, and spectral stability of the Harris sheet}}
+\DeclareTextSymbolDefault{\textsection}{OMS}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{theoremA}{Theorem A}
+\newtheorem*{corollaryB}{Corollary B}
+\newtheorem*{theoremC}{Theorem C}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+
+\newcommand{\eps}{\varepsilon}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arsinh}{\operatorname{arsinh}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\gp}{g'_\eps}
+\newcommand{\conj}[1]{\overline{#1}}
+\newcommand{\Rang}{\mathcal{R}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\At}{\widetilde{A}}
+
+\title[Kelvin--Stuart magnetic islands]{Multi-periodic and modulational instability of Kelvin--Stuart magnetic islands, and spectral stability of the Harris sheet}
+\author{Anonymous}
+\date{24 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+The Kelvin--Stuart (Fadeev) magnetic islands $\phi_\eps=\ln\bigl[(\cosh y+\eps\cos x)/\sqrt{1-\eps^2}\bigr]$, $0\le\eps<1$, are static equilibria of planar incompressible ideal magnetohydrodynamics; at $\eps=0$ the family reduces to the Harris current sheet. Liao, Lin and Zhu (Invent.\ Math.\ 245 (2026)) developed a Hamiltonian framework for the linear stability of this family, stated coalescence instability (linear instability under double-periodic perturbations) for $0\le\eps<1$, and left open whether the islands are unstable under $2m\pi$-periodic perturbations for odd $m>1$ (their Remark~7.1). We prove that for every $\eps\in(0,1)$ the islands are linearly unstable under modulational perturbations $e^{i\alpha x}p(x,y)$, with $p$ $2\pi$-periodic in $x$, for every $\alpha\in\R\setminus\Z$, and hence under $2m\pi$-periodic perturbations for every $m\ge2$, with at least $m-1$ independent unstable modes. The test function is the translation mode of the islands, twisted by the Bloch phase across the line through the X-points. It is not in the range of the field-line transport operator, because its only Bloch-compatible potential has logarithmically divergent energy at the separatrix; it lies in the closure of that range, which is what the index theorem of Lin and Zeng requires, and we show this with explicit approximate potentials. Added to a small bump outside the islands, it gives a negative direction of the energy form. The argument gives a proof of the double-periodic case for $0<\eps<1$ that does not use the test function of the published proof. At $\eps=0$ every element of the closure of the range vanishes on the null line $y=0$, and the energy form is nonnegative there; the Harris sheet is therefore spectrally stable under all multi-periodic and modulational perturbations, and the instability holds exactly for $0<\eps<1$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{Magnetic islands and coalescence}
+Planar incompressible ideal magnetohydrodynamics (MHD) can be written for the stream function $\psi$ and the magnetic potential $\phi$, with velocity $\nabla^\perp\psi$, magnetic field $\nabla^\perp\phi$, $\nabla^\perp:=(\partial_y,-\partial_x)$, vorticity $\omega=-\Delta\psi$ and current density $J=-\Delta\phi$, as
+\begin{equation}\label{eq:mhd}
+\partial_t\phi=\{\psi,\phi\},\qquad \partial_t\omega=\{\psi,\omega\}+\{J,\phi\},\qquad \{f,g\}:=\partial_xf\,\partial_yg-\partial_yf\,\partial_xg
+\end{equation}
+\cite[(1.8)]{LLZ26}. Fadeev, Kvabtskhava and Komarov~\cite{FKK65} observed that the Kelvin--Stuart cat's-eye profiles give static equilibria $(\omega,\phi)=(0,\phi_\eps)$ of \eqref{eq:mhd},
+\begin{equation}\label{eq:phi}
+\phi_\eps(x,y)=\ln\frac{C_\eps(x,y)}{\sqrt{1-\eps^2}},\qquad C_\eps(x,y):=\cosh y+\eps\cos x,\qquad 0\le\eps<1,
+\end{equation}
+on $\Omega:=\T_{2\pi}\times\R$. For $\eps>0$ the field lines form a chain of magnetic islands: closed lines around the O-points $(\pi+2\pi k,0)$, separated from open lines by separatrices that cross at the X-points $(2\pi k,0)$. At $\eps=0$, $\phi_0=\ln\cosh y$ is the Harris current sheet~\cite{Har62}, with field $(\tanh y,0)$ that reverses across the null line $y=0$.
+
+Neighbouring islands of a chain tend to attract and merge. This coalescence instability was studied with energy principles and numerical simulations by Finn and Kaw~\cite{FK77}, Pritchett and Wu~\cite{PW79}, Biskamp and Welter~\cite{BW80} and Bondeson~\cite{Bon83}. Liao, Lin and Zhu~\cite{LLZ26} (called LLZ below) gave a rigorous treatment of the whole family, based on the separable Hamiltonian structure of the linearised equations and the index theorem of Lin and Zeng. Their Theorem~1.5 states that for $0\le\eps<1$ the equilibrium $(0,\phi_\eps)$ is (1) linearly unstable for double-periodic perturbations and (2) spectrally stable for co-periodic perturbations. Their Remark~7.1 records the question that motivates the present paper: whether the islands are linearly unstable under $2m\pi$-periodic perturbations for odd $m>1$ is open, the triple-periodic case in particular, because the test function used for the corresponding Euler instability does not belong to $\Rang(D_{\eps,3})$, the range of the transport operator along field lines.
+
+\subsection{Results}
+A perturbation is \emph{modulational} with Bloch number $\alpha\in\R\setminus\Z$ if it has the form $e^{i\alpha x}p(x,y)$ with $p$ $2\pi$-periodic in $x$, equivalently if it is \emph{$\alpha$-Bloch}: $f(x+2\pi,y)=e^{2\pi i\alpha}f(x,y)$. This is the notion LLZ use for the Euler equations \cite[\S1.1, \S4]{LLZ26}. Since $2m\pi$-periodic functions are sums of $\alpha$-Bloch functions with $\alpha\in\{0,\tfrac1m,\dots,\tfrac{m-1}m\}$, modulational instability for $\alpha=j/m$ gives $2m\pi$-periodic instability. The function spaces are fixed in Section~\ref{sec:setting}; ``finite energy'' means that the potential $\phi$ and the stream function $\psi=(-\Delta)^{-1}\omega$ have square-integrable gradients over a period cell.
+
+\begin{theoremA}
+Let $0<\eps<1$ and $\alpha\in\R\setminus\Z$. The linearisation of \eqref{eq:mhd} at $(0,\phi_\eps)$ has a solution $e^{\lambda t}(\phi_*,\omega_*)$ with $\lambda>0$ and $(\phi_*,\omega_*)\ne0$ $\alpha$-Bloch of finite energy.
+\end{theoremA}
+
+\begin{corollaryB}
+Let $0<\eps<1$ and $m\ge2$. The linearisation of \eqref{eq:mhd} at $(0,\phi_\eps)$ on $\Omega_m:=\T_{2m\pi}\times\R$ has at least $m-1$ linearly independent real eigenfunctions of finite energy with positive eigenvalues; each satisfies the constraints of the energy spaces of LLZ (\S\ref{sec:multi}). Moreover $n^-\bigl(\At_{\eps,m}|_{\Rang(D_{\eps,m})}\bigr)\ge m-1$ in the notation of LLZ.
+\end{corollaryB}
+
+For odd $m$, in particular $m=3$, this answers the question of LLZ Remark~7.1. For $m=2$ it is LLZ Theorem~1.5(1) for $0<\eps<1$; our proof of it does not use the test function \cite[(3.40)]{LLZ26}, the identity \cite[(3.41)]{LLZ26}, \cite[Lemma~3.10]{LLZ26} or \cite[Corollaries~3.5, 3.6]{LLZ26} (Section~\ref{sec:llz}).
+
+\begin{theoremC}
+Let $\eps=0$. For every $\alpha\in\R\setminus\Z$, every element of the closure of the range of the transport operator vanishes on the null line $y=0$, the energy form $\langle\At_0\cdot,\cdot\rangle$ is positive definite on that closure, and the $\alpha$-Bloch linearisation is spectrally stable, with solutions growing at most like $1+|t|^3$. Moreover $n^-\bigl(\At_{0,m}|_{\Rang(D_{0,m})}\bigr)=0$ for every $m\ge1$, and, with \cite[Theorem~1.5(2)]{LLZ26} for the co-periodic sector, the Harris sheet is spectrally stable under $2m\pi$-periodic perturbations for every $m\ge1$.
+\end{theoremC}
+
+Together, Corollary~B and Theorem~C show that the instability in LLZ Theorem~1.5(1) holds exactly for $0<\eps<1$: the endpoint $\eps=0$, which the statement of that theorem includes, is spectrally stable under double-periodic perturbations. For the proof at $\eps=0$, the test function \cite[(3.40)]{LLZ26} is $\cos(x/2)\sech^{1/2}y$, which does not vanish on $y=0$ and so does not lie in the closure of $\Rang(D_{0,2})$ (Remark~\ref{rem:llz0}). Theorem~C agrees with the physical picture: in ideal MHD the magnetic potential on the null line is frozen (compare the channel theorem of Zhai, Zhang and Zhao~\cite[Theorem 1.1]{ZZZ21}, in which the Fourier coefficients of the magnetic potential on the null line are constant in time), while the tearing instability of the sheet pinch studied by Furth, Killeen and Rosenbluth~\cite{FKR63} changes the topology of the field lines and is excluded in ideal dynamics (see the discussion in~\cite{YM13}).
+
+\subsection{Idea of the proof}
+We use the separable Hamiltonian structure of the linearised equations found by LLZ, and the index theorem of Lin and Zeng~\cite{LZ22a,LZ22b} in the form \cite[Lemma~3.1]{LLZ26}: the number of unstable modes equals the number of negative directions of the energy form $\langle\At_\eps\phi,\phi\rangle$, $\At_\eps=-\Delta-\gp$, on the range of the transport operator $D_\eps=-\{\phi_\eps,\cdot\}$, or equivalently on its closure in the energy space. In a Bloch sector with $\alpha\notin\Z$ the hypotheses of the index theorem are elementary (Section~\ref{sec:G}).
+
+The negative direction is built from the translation mode $\tau_\eps=-\partial_x\phi_\eps/\eps=\sin x/C_\eps$, which spans part of the kernel of $\At_\eps$. Twisting it by the Bloch phase on the two sides of the line $x=0$ through the X-point gives $F_\alpha=e^{i\pi\alpha\sgn x}\tau_\eps$ on the cell $|x|<\pi$: an $\alpha$-Bloch function with $\langle\At_\eps F_\alpha,F_\alpha\rangle=0$ whose bilinear form with any other direction reduces to a boundary term on $x=0$ (Section~\ref{sec:mode}). Because $D_\eps y=\eps\tau_\eps$, the mode is locally the transport of $e^{i\pi\alpha\sgn x}y/\eps$; on the open field lines the Bloch condition forces the potential $e^{i\pi\alpha\sgn x}(y-\eta)/\eps$, where $\eta$ is the height at $x=0$ of the field line, and $\eta$ behaves like the square root of the distance to the separatrix. The energy of this potential diverges logarithmically, so $F_\alpha\notin\Rang(D_\eps)$ (Remark~\ref{rem:notinrange}), in line with LLZ Remark~7.1. We show $F_\alpha\in\overline{\Rang(D_\eps)}$: removing $\eta$ near the separatrix, except in a cone around the seam $x=0$ at the X-point, gives potentials whose transport differs from $F_\alpha$ by a remainder supported in a disc of radius $O(\sqrt\delta)$ around the X-point, with energy $O(\delta)$ (Section~\ref{sec:closure}). A bump outside the islands that crosses the seam lies in the range itself, and adding a small multiple of it makes the form negative (Section~\ref{sec:bump}).
+
+At $\eps=0$ the X-points merge into the null line $y=0$, where the transport operator $\tanh y\,\partial_x$ degenerates. Every element of the closure of its range has zero trace on $y=0$, and on such functions the operator $-\partial_y^2-2\sech^2y$ is nonnegative, with ground state $\tanh y$ on each half-line (Section~\ref{sec:harris}).
+
+\subsection{What is used}
+From LLZ we use the linearised equations \cite[(7.2)]{LLZ26}, their separable Hamiltonian form \cite[(7.3), (7.6)]{LLZ26}, which we restate in Bloch spaces, the index theorem \cite[Lemma~3.1]{LLZ26} of Lin and Zeng, and, for the co-periodic sector at $\eps=0$ in Theorem~C only, \cite[Theorem~1.5(2)]{LLZ26}. We use none of the spectral results of \cite[\S2--\S3]{LLZ26}. A companion paper~\cite{Ano26} treats the Euler problem for the same family with a twisted translation mode; the MHD problem differs because the admissible directions are constrained by the transport along field lines. The proofs are analytic; Section~\ref{sec:comp} lists the elementary identities and inequalities that we also checked by exact and ball arithmetic, and some floating-point illustrations.
+
+\section{Setting}\label{sec:setting}
+
+\subsection{Field lines}
+Throughout, $0\le\eps<1$ and $p=(x,y)$, $|p|^2=x^2+y^2$. The following facts are direct computations (Section~\ref{sec:comp}).
+\begin{enumerate}[label=(F\arabic*),leftmargin=*]
+\item\label{F1} $-\Delta\phi_\eps=g(\phi_\eps)$ with $g(s)=-e^{-2s}$, and
+\begin{equation}\label{eq:gp}
+\gp:=g'(\phi_\eps)=\frac{2(1-\eps^2)}{C_\eps^2},\qquad 0<\gp\le\frac{2(1+\eps)}{1-\eps},\qquad \gp\le 32\,e^{-2|y|}\ \text{for } |y|\ge2.
+\end{equation}
+\item\label{F2} The field $B_\eps:=\nabla^\perp\phi_\eps=(\sinh y,\ \eps\sin x)/C_\eps$ is divergence free, and the transport operator is $D_\eps f:=-\{\phi_\eps,f\}=B_\eps\cdot\nabla f$. It annihilates every function of $\phi_\eps$, and
+\begin{equation}\label{eq:Dy}
+D_\eps y=\eps\tau_\eps,\qquad \tau_\eps:=\frac{\sin x}{C_\eps}=-\frac1\eps\,\partial_x\phi_\eps\quad(\eps>0).
+\end{equation}
+\item\label{F3} $\At_\eps\tau_\eps=0$, where $\At_\eps:=-\Delta-\gp$ (differentiate \ref{F1} in $x$).
+\item\label{F4} Put $u:=C_\eps-(1+\eps)=2\sinh^2(y/2)-2\eps\sin^2(x/2)$, a function of $\phi_\eps$. For $\eps>0$ the zeros of $B_\eps$ are the X-points $(2\pi k,0)$, where $u=0$, and the O-points $(\pi+2\pi k,0)$, where $u=-2\eps$. The islands are $E:=\{u<0\}$, the separatrix is $\{u=0\}$, and the open region is $O:=\{u>0\}=O_+\cup O_-$, $O_\pm:=O\cap\{\pm y>0\}$; $O$ does not meet $\{y=0\}$. For $|x|\le\pi$ the separatrix is $|y|=Y_s(x):=2\arsinh\bigl(\sqrt\eps\,|\sin(x/2)|\bigr)\le\sqrt\eps\,|x|$.
+\item\label{F5} On $O_+$ the map $\Phi:(x,y)\mapsto(x,u(x,y))$ is a $C^\infty$ diffeomorphism onto $\R\times(0,\infty)$, with inverse $y=Y(x,c):=2\arsinh\sqrt{c/2+\eps\sin^2(x/2)}$, which is $2\pi$-periodic in $x$. Since $D_\eps u=0$, in these coordinates $D_\eps=B_{\eps,1}\,\partial_x|_c$, with $B_{\eps,1}=\sinh y/C_\eps>0$. The same holds on $O_-$ with $y=-Y(x,c)$ and $B_{\eps,1}<0$.
+\end{enumerate}
+On $O$ define the signed height at $x=0$ of the field line through $(x,y)$,
+\begin{equation}\label{eq:eta}
+\eta(x,y):=\sgn(y)\,Y(0,u(x,y))=\sgn(y)\,2\arsinh\sqrt{u(x,y)/2}.
+\end{equation}
+Then $\eta\in C^\infty(O)$, $D_\eps\eta=0$, $\eta(0,y)=y$ for $y\ne0$, $|\eta|\le|y|$ (because $u\le2\sinh^2(y/2)$), $\eta\to0$ as $u\to0^+$, and
+\begin{equation}\label{eq:grad-eta}
+\nabla\eta=\frac{\sgn(y)\,\nabla u}{\sqrt{2u}\,\sqrt{1+u/2}}.
+\end{equation}
+
+\subsection{Bloch spaces}
+Fix $\alpha\in\R\setminus\Z$, put $d_\alpha:=\operatorname{dist}(\alpha,\Z)>0$, and let $S:=(-\pi,\pi)\times\R$ be the period cell. A function $f$ on $\R^2$ is $\alpha$-Bloch if $f(x+2\pi,y)=e^{2\pi i\alpha}f(x,y)$. Let
+\[
+X_\alpha:=\Bigl\{f\in H^1_{\rm loc}(\R^2;\C):\ f\ \alpha\text{-Bloch},\ \|f\|_\alpha^2:=\int_S|\nabla f|^2<\infty\Bigr\},
+\]
+regarded as a \emph{real} Hilbert space with inner product $(f,g)_\alpha:=\operatorname{Re}\int_S\nabla f\cdot\nabla\conj g$. Complex-linear operators are in particular real-linear, and all statements about dimensions below are over $\R$ unless stated otherwise.
+
+\begin{lemma}\label{lem:bloch}
+\begin{enumerate}[label=(\alph*)]
+\item For $f\in X_\alpha$, $\int_S|f|^2\le d_\alpha^{-2}\int_S|\partial_xf|^2$. Hence $\|\cdot\|_\alpha$ is equivalent to the $H^1(S)$ norm and $X_\alpha$ is complete.
+\item The space $C^\infty_{\alpha,c}$ of smooth $\alpha$-Bloch functions that vanish for $|y|$ large is dense in $X_\alpha$.
+\item The traces $f\mapsto f(0,\cdot)\in L^2(\R)$ and $f\mapsto f(\cdot,0)\in L^2(-\pi,\pi)$ are bounded on $X_\alpha$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) For a.e.\ $y$, $f(\cdot,y)$ is locally absolutely continuous and $e^{-i\alpha x}f(\cdot,y)$ is $2\pi$-periodic, so $f(x,y)=\sum_kc_k(y)e^{i(k+\alpha)x}$ and, by Parseval, $\int_{-\pi}^\pi|\partial_xf|^2\dd x=2\pi\sum_k(k+\alpha)^2|c_k|^2\ge d_\alpha^2\int_{-\pi}^\pi|f|^2\dd x$. Integrate in $y$. The Bloch condition passes to $H^1_{\rm loc}$ limits. (b) Truncate with $\chi(y/R)$, which costs $\|f\nabla\chi(\cdot/R)\|_{L^2(S)}\le CR^{-1}\|f\|_{L^2(S)}$, and mollify; mollification commutes with translations and preserves the Bloch condition. (c) The trace theorem for $H^1$ of the strips $(-\pi,\pi)\times\R$ and $(-\pi/2,\pi/2)\times\R$, together with (a).
+\end{proof}
+
+\subsection{The linearised equations as a separable Hamiltonian system}
+The linearisation of \eqref{eq:mhd} at $(0,\phi_\eps)$ is \cite[(7.2)]{LLZ26}
+\begin{equation}\label{eq:lin}
+\partial_t\phi=-\{\phi_\eps,\psi\}=D_\eps\psi,\qquad \partial_t\omega=-\{\phi_\eps,\At_\eps\phi\}=D_\eps(\At_\eps\phi),\qquad \psi=(-\Delta)^{-1}\omega.
+\end{equation}
+Its coefficients are $2\pi$-periodic in $x$, so it preserves the $\alpha$-Bloch class. As in \cite[(7.3), (7.6)]{LLZ26} we write it in the separable form
+\begin{equation}\label{eq:ham}
+\partial_t\begin{pmatrix}\phi\\ \omega\end{pmatrix}=\begin{pmatrix}0&B\\-B'&0\end{pmatrix}\begin{pmatrix}L&0\\0&A\end{pmatrix}\begin{pmatrix}\phi\\ \omega\end{pmatrix}=JL\begin{pmatrix}\phi\\ \omega\end{pmatrix}
+\end{equation}
+with the following choices.
+\begin{itemize}[leftmargin=*]
+\item $X:=X_\alpha$ (magnetic potentials) and $Y:=X_\alpha^*$ (vorticities, the real dual of $X_\alpha$); thus $Y^*=X_\alpha$ (stream functions).
+\item $L:X\to X^*$, $\langle L f,g\rangle:=\operatorname{Re}\cQ_\eps(f,g)$, where $\cQ_\eps(f,g):=\int_S\bigl(\nabla f\cdot\nabla\conj g-\gp f\conj g\bigr)$; this is $\At_\eps$ in weak form. We write $\cQ_\eps[f]:=\cQ_\eps(f,f)=\langle Lf,f\rangle$.
+\item $A:Y\to Y^*$ is $(-\Delta)^{-1}$: $A\omega$ is the unique $\psi\in X_\alpha$ with $(\psi,g)_\alpha=\omega(g)$ for all $g\in X_\alpha$, the inverse of the Riesz isomorphism.
+\item $B:Y^*\supset D(B)\to X$ is $D_\eps$ with its maximal domain $D(B):=\{\psi\in X_\alpha:\ D_\eps\psi\in X_\alpha\}$; here $D_\eps\psi=B_\eps\cdot\nabla\psi\in L^2_{\rm loc}$. $B':X^*\supset D(B')\to Y$ is its dual operator.
+\end{itemize}
+For $\psi\in C^\infty_{\alpha,c}$ and $\ell=\operatorname{Re}\int_S w\,\conj{\,\cdot\,}$ with $w\in C^\infty_{\alpha,c}$, the identity $\ell(D_\eps\psi)=-\operatorname{Re}\int_S(D_\eps w)\conj\psi$ (from $\operatorname{div}B_\eps=0$) shows that $-B'$ acts as $D_\eps$; so \eqref{eq:ham} is the weak form of \eqref{eq:lin} for $\alpha$-Bloch perturbations, exactly as \cite[(7.3)]{LLZ26} is for co-periodic ones. The $\alpha$-sector is \emph{linearly unstable} if $JL$ has an eigenvalue with positive real part, and \emph{spectrally stable} if $\sigma(JL)\subset i\R$.
+
+\subsection{The index theorem}
+We use the index theorem of Lin and Zeng \cite[Theorem~2.1]{LZ22b} in the form stated in \cite[Lemma~3.1]{LLZ26}. Lin and Zeng state hypothesis (G4) as a condition on domains; by \cite[Remark~2.2]{LZ22b}, which refers to \cite[Remark~2.3]{LZ22a}, it holds when the kernels are finite dimensional, which is the form below. \emph{Let $X,Y$ be real Hilbert spaces and consider \eqref{eq:ham}; assume}
+\begin{enumerate}[label=(G\arabic*),leftmargin=*]
+\item \emph{$B:Y^*\supset D(B)\to X$ and its dual $B':X^*\supset D(B')\to Y$ are densely defined and closed;}
+\item \emph{$A:Y\to Y^*$ is bounded and self-dual, and $Y=\ker A\oplus Y_+$ with $\langle Av,v\rangle\ge\delta\|v\|^2$ on the closed subspace $Y_+$;}
+\item \emph{$L:X\to X^*$ is bounded and self-dual, and $X=X_-\oplus\ker L\oplus X_+$ (closed subspaces) with $\dim\ker L<\infty$, $n^-(L)=\dim X_-<\infty$, $\langle Lu,u\rangle<0$ on $X_-\setminus\{0\}$ and $\langle Lu,u\rangle\ge\delta\|u\|^2$ on $X_+$;}
+\item \emph{$\dim\ker L<\infty$ and $\dim\ker A<\infty$.}
+\end{enumerate}
+\emph{Then $JL$ generates a $C^0$ group on $X\times Y$, and $X\times Y=E^u\oplus E^c\oplus E^s$ with invariant closed subspaces, where $E^u$ ($E^s$) consists of eigenvectors of positive (negative) eigenvalues of $JL$,}
+\begin{equation}\label{eq:index}
+\dim E^u=\dim E^s=n^-\bigl(L|_{\Rang(BA)}\bigr),
+\end{equation}
+\emph{and $|e^{tJL}|_{E^c}|\le M(1+|t|^3)$.} Here $n^-(L|_V)$ is the largest dimension of a subspace of $V$ on which $\langle L\cdot,\cdot\rangle$ is negative definite. Two remarks are used repeatedly. Since $A$ is onto, $\Rang(BA)=\Rang(B)$. Since $\langle L\cdot,\cdot\rangle$ is bounded on $X$, a subspace of $\overline{\Rang(B)}$ (closure in $X$) of finite dimension on which the form is negative definite can be moved into $\Rang(B)$ by a small perturbation, so $n^-(L|_{\Rang(B)})=n^-(L|_{\overline{\Rang(B)}})$.
+
+\section{The hypotheses (G1)--(G4) in a Bloch sector}\label{sec:G}
+
+\begin{lemma}\label{lem:G}
+For every $\eps\in[0,1)$ and $\alpha\in\R\setminus\Z$, the system \eqref{eq:ham} satisfies (G1)--(G4).
+\end{lemma}
+
+\begin{proof}
+(G1) $C^\infty_{\alpha,c}\subset D(B)$, because $B_\eps$ is smooth with bounded derivatives; by Lemma~\ref{lem:bloch}(b), $B$ is densely defined. If $\psi_n\to\psi$ and $D_\eps\psi_n\to w$ in $X_\alpha$, then $D_\eps\psi_n\to D_\eps\psi$ in $L^2(S)$ since $B_\eps$ is bounded, and $D_\eps\psi_n\to w$ in $L^2(S)$ by Lemma~\ref{lem:bloch}(a); so $w=D_\eps\psi$, $\psi\in D(B)$, and $B$ is closed. The spaces are Hilbert spaces, hence reflexive, and the dual of a densely defined closed operator between reflexive spaces is densely defined and closed \cite[Theorem~III.5.29]{Kat95}.
+
+(G2) $A$ is the inverse of the Riesz isomorphism, so it is bounded and self-dual with $\langle A\omega,\omega\rangle=\|\omega\|_{X^*}^2$; take $\ker A=\{0\}$, $Y_+=Y$, $\delta=1$.
+
+(G3) $L$ is bounded and self-dual by Lemma~\ref{lem:bloch}(a) and \eqref{eq:gp}. Let $T:X\to X$ be defined by $(Tf,g)_\alpha=\operatorname{Re}\int_S\gp f\conj g$, so that $\langle Lf,g\rangle=((I-T)f,g)_\alpha$, and $T$ is self-adjoint and nonnegative. $T$ is compact: if $f_n\rightharpoonup0$ in $X$ then, for $R\ge2$, $\int_{S\cap\{|y|>R\}}\gp|f_n|^2\le32e^{-2R}d_\alpha^{-2}\sup_n\|f_n\|_\alpha^2$, while $f_n\to0$ in $L^2(S\cap\{|y|<R\})$ by the Rellich theorem; so $(Tf_n,f_n)_\alpha\to0$, and $\|Tf_n\|_\alpha^2=(Tf_n,Tf_n)_\alpha\le(Tf_n,f_n)_\alpha^{1/2}(T^2f_n,Tf_n)_\alpha^{1/2}\to0$ by the Cauchy--Schwarz inequality for the nonnegative form of $T$. By the spectral theorem for compact self-adjoint operators, $X$ is the orthogonal sum of the eigenspaces of $T$, whose eigenvalues accumulate only at $0$. Let $X_-$ be the sum of the eigenspaces with eigenvalue $>1$, $\ker L$ the eigenspace for $1$, and $X_+$ the closed sum of the others; $X_-$ and $\ker L$ are finite dimensional, $\langle Lu,u\rangle\le(1-\mu_-)\|u\|^2<0$ on $X_-\setminus\{0\}$ with $\mu_->1$ the least eigenvalue above $1$, and $\langle Lu,u\rangle\ge(1-\mu_+)\|u\|^2$ on $X_+$ with $\mu_+<1$ the largest eigenvalue below $1$ (or $0$).
+
+(G4) follows from (G2) and (G3).
+\end{proof}
+
+\section{The twisted translation mode}\label{sec:mode}
+
+From now on in Sections~\ref{sec:mode}--\ref{sec:multi}, $0<\eps<1$. For $\alpha\in\R\setminus\Z$ let $F_\alpha$ be the $\alpha$-Bloch function with
+\begin{equation}\label{eq:F}
+F_\alpha(x,y):=e^{i\pi\alpha\sgn x}\,\tau_\eps(x,y)\qquad(|x|<\pi).
+\end{equation}
+Since $\tau_\eps$ vanishes on $x\in\pi\Z$, $F_\alpha$ is continuous; on $(0,2\pi)\times\R$ it equals $e^{i\pi\alpha}\tau_\eps$ (the part on $(\pi,2\pi)$ is the Bloch translate of the part on $(-\pi,0)$), so it is smooth away from the lines $x\in2\pi\Z$, where its $x$-derivative jumps. It decays like $e^{-|y|}$ with its derivatives. Hence $F_\alpha\in X_\alpha$.
+
+\begin{lemma}\label{lem:mode}
+$\cQ_\eps[F_\alpha]=0$, and for every $G\in X_\alpha$
+\begin{equation}\label{eq:linvar}
+\cQ_\eps(F_\alpha,G)=-2i\sin(\pi\alpha)\int_\R\frac{\conj{G(0,y)}}{\cosh y+\eps}\dd y.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+On $(0,2\pi)\times\R$, $F_\alpha=e^{i\pi\alpha}\tau_\eps$ with $\tau_\eps$ smooth, $2\pi$-periodic, zero on $x\in\{0,2\pi\}$ and exponentially decaying; integrating by parts and using \ref{F3}, $\cQ_\eps[F_\alpha]=\int_{(0,2\pi)\times\R}\bigl(|\nabla\tau_\eps|^2-\gp\tau_\eps^2\bigr)=\int\tau_\eps\At_\eps\tau_\eps=0$ (the integrand of $\cQ_\eps[f]$ is $2\pi$-periodic for Bloch $f$, so any period cell may be used). For \eqref{eq:linvar} it suffices, by Lemma~\ref{lem:bloch}(b),(c), to take $G\in C^\infty_{\alpha,c}$. Split $S$ into $S_\pm:=S\cap\{\pm x>0\}$, where $F_\alpha=e^{\pm i\pi\alpha}\tau_\eps$ is smooth up to the boundary. Green's formula on $S_\pm$ with $\At_\eps F_\alpha=0$ leaves boundary terms on $x=0$ and $x=\pm\pi$. Those on $x=\pm\pi$ cancel, because $\partial_xF_\alpha\,\conj G$ is $2\pi$-periodic. On $x=0$, with $\partial_x\tau_\eps(0,y)=1/(\cosh y+\eps)$,
+\[
+\cQ_\eps(F_\alpha,G)=-\int_\R\bigl[\partial_xF_\alpha(0^+,y)-\partial_xF_\alpha(0^-,y)\bigr]\conj{G(0,y)}\dd y=-\bigl(e^{i\pi\alpha}-e^{-i\pi\alpha}\bigr)\int_\R\frac{\conj{G(0,y)}}{\cosh y+\eps}\dd y.\qedhere
+\]
+\end{proof}
+
+\section{The twisted mode lies in the closure of the range}\label{sec:closure}
+
+\begin{proposition}\label{prop:closure}
+Let $0<\eps<1$, $\alpha\in\R\setminus\Z$ and $0<\delta\le\delta_0:=(1-\eps)/16$. There are $\Psi_\delta\in D(B)$ and $e_\delta\in X_\alpha$ with
+\[
+D_\eps\Psi_\delta=F_\alpha+e_\delta,\qquad \|e_\delta\|_\alpha^2\le C_\eps\,\delta,
+\]
+where $C_\eps$ depends only on $\eps$ and on the cut-off functions fixed below. In particular $F_\alpha\in\overline{\Rang(B)}$, the closure of $\Rang(D_\eps)$ in $X_\alpha$.
+\end{proposition}
+
+The potential is modelled on the exact (infinite-energy) potential $e^{i\pi\alpha\sgn x}(y-\eta)/\eps$ on $O$, continued by $e^{i\pi\alpha\sgn x}y/\eps$ on the islands; by \eqref{eq:Dy} and $D_\eps\eta=0$ its transport is $F_\alpha$, and it vanishes on the seam $x=0$ because $\eta(0,y)=y$.
+
+\subsection{Cut-offs}
+Fix $\theta,\zeta,\chi\in C^\infty(\R;[0,1])$ with $\theta=0$ on $(-\infty,\tfrac12]$ and $\theta=1$ on $[1,\infty)$; $\zeta$ even, $\zeta=1$ on $[-\tfrac12,\tfrac12]$ and $\zeta=0$ outside $(-1,1)$; $\chi=1$ on $[-\tfrac12,\tfrac12]$ and $\chi=0$ outside $(-1,1)$. Let
+\[
+A(x,y):=1-\chi(y)\,\zeta(x/y)\quad(y\ne0),\qquad A(x,0):=1\quad(x\ne0).
+\]
+Then $A\in C^\infty(\R^2\setminus\{0\})$, $A$ is even in $x$, and $1-A$ is supported in the cone $\Gamma:=\{|x|\le|y|\le1\}$. On $\{|y|\le\tfrac12\}$, $A=1-\zeta(x/y)$, and
+\begin{equation}\label{eq:gradA}
+|\nabla A|\le\frac{2\|\zeta'\|_\infty}{|p|},\qquad |\nabla^2A|\le\frac{c_\zeta}{|p|^2}\qquad\text{on }\{|y|\le\tfrac12\}\setminus\{0\},
+\end{equation}
+since $\nabla[\zeta(x/y)]=\zeta'(x/y)(1/y,-x/y^2)$ is supported in $\{|y|/2\le|x|\le|y|\}$, where $|p|^2\le2y^2$.
+
+\begin{lemma}\label{lem:cone}
+On $\Gamma$, $u\ge\frac{1-\eps}{2}y^2\ge\frac{1-\eps}{4}|p|^2$. Hence $\Gamma\setminus\{0\}\subset O$ and $\Gamma\cap\{u<\delta\}\subset\{|p|<r_\delta\}$, $r_\delta:=2\sqrt{\delta/(1-\eps)}\le\tfrac12$. Every point of the separatrix in $\overline S\setminus\{0\}$ satisfies $|x|>|y|$.
+\end{lemma}
+
+\begin{proof}
+$2\sinh^2(y/2)\ge y^2/2$ and $2\eps\sin^2(x/2)\le\eps x^2/2\le\eps y^2/2$ on $\Gamma$; and $|p|^2\le2y^2$ there. The last statement is $Y_s(x)\le\sqrt\eps|x|<|x|$ from \ref{F4}.
+\end{proof}
+
+\subsection{The potentials}
+Write $\theta_\delta:=\theta(u/\delta)$, and define on $\overline S$
+\begin{equation}\label{eq:M}
+M_\delta:=\eta\,\bigl[1-A\,(1-\theta_\delta)\bigr]\ \text{on }O\cap\overline S,\qquad M_\delta:=0\ \text{on }\overline S\setminus O,
+\end{equation}
+\begin{equation}\label{eq:Psi}
+\Psi_\delta:=\frac{e^{i\pi\alpha\sgn x}}{\eps}\,\bigl(y-M_\delta\bigr)\ \text{on }S,\qquad e_\delta:=\frac{e^{i\pi\alpha\sgn x}}{\eps}\,\eta\,(1-\theta_\delta)\,D_\eps A\ \text{on }O\cap S,\quad e_\delta:=0\ \text{on }S\setminus O,
+\end{equation}
+both extended to $\R^2$ as $\alpha$-Bloch functions.
+
+\begin{lemma}\label{lem:M}
+\begin{enumerate}[label=(\alph*)]
+\item $M_\delta\in C^\infty(\overline S\setminus\{0\})$, and $M_\delta=\eta\,\theta_\delta$ in a neighbourhood of $\{x=\pm\pi\}$.
+\item $M_\delta(0,y)=y$ for $y\ne0$, and $M_\delta$ is even in $x$.
+\item $|\nabla M_\delta|$ is bounded on $\{0<|p|<1\}$.
+\item $y-M_\delta$ and its gradient are $O(e^{-|y|})$ as $|y|\to\infty$, uniformly in $x$.
+\item $D_\eps M_\delta=-\eta\,(1-\theta_\delta)\,D_\eps A$ on $O\cap S$, and $D_\eps M_\delta=0$ on $S\setminus(O\cup\{0\})$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) At points of $O$ all factors are smooth. On the open islands $M_\delta=0$. Let $p_0\ne0$ be on the separatrix. By Lemma~\ref{lem:cone}, $p_0\notin\Gamma$, so $A=1$ near $p_0$; and $u<\delta/2$ near $p_0$, so $\theta_\delta=0$ there. Hence $M_\delta=\eta\,[1-1]=0$ on $O$ near $p_0$, and $M_\delta\equiv0$ near $p_0$. Near $x=\pm\pi$ we have $A=1$ because $\Gamma\subset\{|x|\le1\}$.
+(b) For $y\ne0$, $(0,y)\in O$ and $\eta(0,y)=y$. If $|y|<\tfrac12$, then $A(0,y)=1-\zeta(0)=0$. If $|y|\ge\tfrac12$, then $u(0,y)=2\sinh^2(y/2)\ge2\sinh^2(1/4)>\delta_0\ge\delta$, so $\theta_\delta=1$. In both cases $M_\delta(0,y)=\eta(0,y)=y$. Evenness: $u$, $\eta$ and $A$ are even in $x$.
+(c) If $|p|^2<\delta/2$ and $|p|<1$, then $u\le2\sinh^2(y/2)\le y^2<\delta/2$, so $\theta_\delta=0$ and $M_\delta=\eta\,\zeta(x/y)$ on $O$, which vanishes outside $\Gamma$. On $\Gamma\cap\{0<|p|<1\}$: $|\eta|\le|y|\le|p|$, $|\nabla u|^2=\eps^2\sin^2x+\sinh^2y\le(1.2\,|p|)^2$, and $u\ge(1-\eps)|p|^2/4$, so by \eqref{eq:grad-eta} $|\nabla\eta|\le1.2\sqrt2/\sqrt{1-\eps}$, and $|\eta|\,|\nabla[\zeta(x/y)]|\le2\|\zeta'\|_\infty$ by \eqref{eq:gradA}. So $\nabla M_\delta$ is bounded on $\{0<|p|^2<\delta/2\}$; on the compact set $\{\delta/2\le|p|^2\le1\}\cap\overline S$ it is bounded by (a).
+(d) For $|y|\ge2$ we have $A=1$ and $u\ge2\sinh^2(1)-2>\tfrac1{16}\ge\delta$, so $\theta_\delta=1$ and $M_\delta=\eta$. For $y\ge2$, since $\partial_c\,2\arsinh\sqrt{c/2}=1/\sqrt{c(c+2)}$, we get $0\le y-\eta=\int_{u}^{u+2\eps\sin^2(x/2)}\frac{\dd c}{\sqrt{c(c+2)}}\le\frac{2\eps}{u}$, and $\nabla(y-\eta)=\bigl(\eps\sin x,\ \sqrt{u(u+2)}-\sinh y\bigr)/\sqrt{u(u+2)}$, where $u(u+2)=\sinh^2y-4\eps\sin^2(x/2)\cosh y+4\eps^2\sin^4(x/2)$; both are $O(e^{-y})$. The case $y\le-2$ is symmetric.
+(e) On $O$, $D_\eps\eta=0$ and $D_\eps\theta_\delta=\theta'(u/\delta)D_\eps u/\delta=0$, so $D_\eps M_\delta=-\eta(1-\theta_\delta)D_\eps A$. Off $O$, $M_\delta$ vanishes on a neighbourhood of every point other than $0$, by (a).
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:closure}]
+\emph{$\Psi_\delta\in X_\alpha$.} On $S$, $\Psi_\delta$ is smooth off $\{x=0\}\cup\{0\}$ and continuous across $x=0$, where it vanishes by Lemma~\ref{lem:M}(b). Across $x=\pm\pi$ its $\alpha$-Bloch extension is continuous by evenness (the values at $x=\pi$ and $x=-\pi$ differ by the factor $e^{2\pi i\alpha}$) and in fact smooth, by Lemma~\ref{lem:M}(a), because $\eta\,\theta_\delta$ is $2\pi$-periodic. By Lemma~\ref{lem:M}(c),(d), $\Psi_\delta$ is locally Lipschitz on $\R^2$ and $\int_S|\nabla\Psi_\delta|^2<\infty$.
+
+\emph{The equation.} On $S$ off $\{x=0\}\cup\{0\}$, by \eqref{eq:Dy} and Lemma~\ref{lem:M}(e),
+\[
+D_\eps\Psi_\delta=\frac{e^{i\pi\alpha\sgn x}}{\eps}\bigl(\eps\tau_\eps-D_\eps M_\delta\bigr)=F_\alpha+e_\delta .
+\]
+Since $\Psi_\delta$ is locally Lipschitz, this holds in the sense of distributions, and on all of $\R^2$ by the Bloch property.
+
+\emph{The remainder.} $D_\eps A\ne0$ only on $\Gamma$, and $1-\theta_\delta\ne0$ only on $\{u<\delta\}$; by Lemma~\ref{lem:cone}, $\operatorname{supp}e_\delta\cap\overline S\subset\Gamma\cap\{|p|\le r_\delta\}$, with $r_\delta\le\tfrac12$. There $\chi(y)=1$, $D_\eps A=-B_\eps\cdot\nabla[\zeta(x/y)]$, $C_\eps\ge1$, $|B_\eps|\le1.2|p|$ and $|\nabla B_\eps|\le c_B$ for an absolute constant $c_B$; with \eqref{eq:gradA},
+\[
+|D_\eps A|\le2.4\|\zeta'\|_\infty,\qquad |\nabla D_\eps A|\le\frac{2c_B\|\zeta'\|_\infty+1.2\,c_\zeta}{|p|}.
+\]
+Moreover $|\eta|\le|p|$, $|\nabla\eta|\le1.7/\sqrt{1-\eps}$ (proof of Lemma~\ref{lem:M}(c)), and $|\eta|\,|\nabla\theta_\delta|\le|p|\,\|\theta'\|_\infty\,1.2|p|/\delta$, which is at most $4.8\|\theta'\|_\infty/(1-\eps)$ because $|p|^2\le4\delta/(1-\eps)$ on the support. The support of $e_\delta$ lies in $\{|y|/2\le|x|\le|y|\}$, which meets the seam $x=0$ only at the origin, so the phase $e^{i\pi\alpha\sgn x}$ is constant on each connected component of $\operatorname{supp}e_\delta\setminus\{0\}$. Hence $e_\delta$ is smooth off $0$, $|e_\delta|\le2.4\|\zeta'\|_\infty|p|/\eps$, and $|\nabla e_\delta|\le K_\eps$ for a constant $K_\eps$ independent of $\delta$. So $e_\delta$ is Lipschitz with support in the disc of radius $r_\delta$, $e_\delta\in X_\alpha$, and
+\[
+\|e_\delta\|_\alpha^2\le\pi r_\delta^2K_\eps^2=\frac{4\pi K_\eps^2}{1-\eps}\,\delta .
+\]
+Finally $D_\eps\Psi_\delta=F_\alpha+e_\delta\in X_\alpha$, so $\Psi_\delta\in D(B)$ and $\|F_\alpha-B\Psi_\delta\|_\alpha=\|e_\delta\|_\alpha\to0$.
+\end{proof}
+
+\begin{remark}[$F_\alpha$ is not in the range]\label{rem:notinrange}
+Suppose $\psi\in D(B)$ and $D_\eps\psi=F_\alpha$. In the coordinates of \ref{F5} on $O_+$, $\psi\circ\Phi^{-1}\in H^1_{\rm loc}(\R\times(0,\infty))$ and $\partial_x(\psi\circ\Phi^{-1})=(F_\alpha/B_{\eps,1})\circ\Phi^{-1}$. For a.e.\ $c>0$, $x\mapsto\psi(x,Y(x,c))$ is therefore absolutely continuous with derivative $F_\alpha/B_{\eps,1}=e^{i\pi\alpha\sgn x}\,\partial_xY(x,c)/\eps$ (by \eqref{eq:Dy}), so $\psi(x,Y(x,c))=\psi(0,Y(0,c))+e^{i\pi\alpha\sgn x}(Y(x,c)-Y(0,c))/\eps$ for $|x|\le\pi$. The Bloch condition between $x=-\pi$ and $x=\pi$, with $Y(\pi,c)=Y(-\pi,c)$, gives $(1-e^{2\pi i\alpha})\psi(0,Y(0,c))=0$. Hence $\psi=e^{i\pi\alpha\sgn x}(y-\eta)/\eps$ a.e.\ on $O_+\cap S$. By \eqref{eq:grad-eta} and the coarea formula, $\int_{O_+\cap S\cap\{|x|\ge\pi/2\}}|\nabla\eta|^2=\infty$ (the integrand is $\asymp1/u$ near the separatrix, where $|\nabla u|$ is bounded below), so $\|\psi\|_\alpha=\infty$, a contradiction. Thus $F_\alpha\in\overline{\Rang(B)}\setminus\Rang(B)$. Consequently the approximants of Proposition~\ref{prop:closure} satisfy $\|\Psi_\delta\|_\alpha\to\infty$ as $\delta\to0$: if $\|\Psi_{\delta_n}\|_\alpha$ were bounded along a sequence $\delta_n\to0$, a subsequence would converge weakly in $X_\alpha$ to some $\Psi$; then $D_\eps\Psi_{\delta_n}=B_\eps\cdot\nabla\Psi_{\delta_n}$ would converge weakly in $L^2(S)$ to $D_\eps\Psi$ and strongly to $F_\alpha$, so $D_\eps\Psi=F_\alpha\in X_\alpha$, $\Psi\in D(B)$ and $F_\alpha\in\Rang(B)$.
+\end{remark}
+
+\section{A bump in the range, and the proof of Theorem A}\label{sec:bump}
+
+Let $K:=[-\tfrac12,\tfrac12]\times[1,3]$. On $K$, for every $\eps\in[0,1)$,
+\begin{equation}\label{eq:uK}
+u\ge u_K:=2\sinh^2\tfrac12-2\sin^2\tfrac14>0.42,
+\end{equation}
+so $K\subset O_+$, and the field lines through $K$ have levels in $[u_K,2\sinh^2\tfrac32]$.
+
+\begin{lemma}\label{lem:bump}
+Let $b\in C^1(\R^2;\R)$ with $\operatorname{supp}b\subset K$, and let $H$ be the $\alpha$-Bloch function with $H=i\,b$ on $S$. Then $H\in\Rang(B)$.
+\end{lemma}
+
+\begin{proof}
+In the coordinates of \ref{F5} let $\hat h:=(H/B_{\eps,1})\circ\Phi^{-1}$ on $\R\times(0,\infty)$; $\hat h\in C^1$, it is $\alpha$-Bloch in $x$ (since $Y$ and $B_{\eps,1}$ are $2\pi$-periodic), and it vanishes unless $c\in[u_K,2\sinh^2\tfrac32]$, where $B_{\eps,1}\ge\sinh1/(\cosh3+1)$. Put
+\[
+\hat\Psi(x,c):=\frac1{e^{2\pi i\alpha}-1}\int_x^{x+2\pi}\hat h(s,c)\dd s .
+\]
+Then $\hat\Psi\in C^1$, $\hat\Psi(x+2\pi,c)=e^{2\pi i\alpha}\hat\Psi(x,c)$, and $\partial_x\hat\Psi=(\hat h(x+2\pi,c)-\hat h(x,c))/(e^{2\pi i\alpha}-1)=\hat h$. Let $\Psi_H:=\hat\Psi\circ\Phi$ on $O_+$ and $\Psi_H:=0$ elsewhere. It is $C^1$ on $\R^2$, $\alpha$-Bloch, supported in $\{y>0,\ u_K\le u\le2\sinh^2\tfrac32\}$, whose intersection with $\overline S$ is compact; so $\Psi_H\in X_\alpha$. By \ref{F5}, $D_\eps\Psi_H=B_{\eps,1}\partial_x\hat\Psi\circ\Phi=H\in X_\alpha$, so $\Psi_H\in D(B)$ and $H=B\Psi_H$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~A]
+The $\alpha$-Bloch class depends only on $\alpha$ modulo $1$, so we may take $\alpha\in(0,1)$, and then $\sin(\pi\alpha)>0$. Take
+\begin{equation}\label{eq:b}
+b(x,y):=\cos^2(\pi x)\,\sin^2\bigl(\tfrac\pi2(y-1)\bigr)\ \text{on }K,\qquad b:=0\ \text{elsewhere},
+\end{equation}
+which is $C^1$ with $\operatorname{supp}b=K$, and let $H$ be as in Lemma~\ref{lem:bump}. Then $\int_S|\nabla b|^2=15\pi^2/32$ and
+\[
+k_\eps:=\int_1^3\frac{b(0,y)}{\cosh y+\eps}\dd y\ \ge\ k_1:=\int_1^3\frac{\sin^2(\tfrac\pi2(y-1))}{\cosh y+1}\dd y>0.2 .
+\]
+Only $k_1>0$ is needed below; the elementary bound $k_1\ge(\cosh3+1)^{-1}\int_1^3\sin^2(\tfrac\pi2(y-1))\dd y=(\cosh3+1)^{-1}>0.09$ already gives \eqref{eq:negative} with $0.0070$ in place of $0.034$, and the enclosure $k_1\in[0.21477025,0.21477026]$ is computed in ball arithmetic (Section~\ref{sec:comp}).
+By Lemma~\ref{lem:mode}, with $\conj{H(0,y)}=-ib(0,y)$, $\cQ_\eps(F_\alpha,H)=-2\sin(\pi\alpha)k_\eps$, which is real, so for $t\in\R$
+\[
+\cQ_\eps[F_\alpha+tH]=-4t\sin(\pi\alpha)k_\eps+t^2\,\cQ_\eps[b]\le-4t\sin(\pi\alpha)k_\eps+\tfrac{15\pi^2}{32}t^2 .
+\]
+With $t=\frac{64\sin(\pi\alpha)k_\eps}{15\pi^2}$,
+\begin{equation}\label{eq:negative}
+\cQ_\eps[F_\alpha+tH]\le-\frac{128}{15\pi^2}\,k_1^2\,\sin^2(\pi\alpha)<-0.034\,\sin^2(\pi\alpha).
+\end{equation}
+By Proposition~\ref{prop:closure} and Lemma~\ref{lem:bump}, $W:=F_\alpha+tH\in\overline{\Rang(B)}$; so is $iW$, and the form is negative definite on the real span of $W$ and $iW$ because $\cQ_\eps[(a+ib)W]=(a^2+b^2)\cQ_\eps[W]$. Hence $n^-(L|_{\Rang(B)})=n^-(L|_{\overline{\Rang(B)}})\ge2$. By Lemma~\ref{lem:G} and \eqref{eq:index}, $E^u\ne\{0\}$: there are $\lambda>0$ and $(\phi_*,\omega_*)\in X\times Y\setminus\{0\}$ with $JL(\phi_*,\omega_*)=\lambda(\phi_*,\omega_*)$, and $e^{\lambda t}(\phi_*,\omega_*)$ solves \eqref{eq:ham}. The stream function $\psi_*=A\omega_*$ lies in $X_\alpha$.
+\end{proof}
+
+\begin{remark}
+The bound \eqref{eq:negative} is uniform in $\eps\in(0,1)$, but the approximation is not: the constant $C_\eps$ in Proposition~\ref{prop:closure} carries the factor $\eps^{-2}$ from \eqref{eq:Psi}, and at $\eps=0$ no direction with nonzero trace on the null line is admissible (Section~\ref{sec:harris}). We make no claim about the size of the growth rate $\lambda$.
+\end{remark}
+
+\section{Multi-periodic perturbations: proof of Corollary B}\label{sec:multi}
+
+Let $m\ge2$. LLZ work on $\Omega_m=\T_{2m\pi}\times\R$ with the real spaces \cite[(3.7), (7.6)]{LLZ26}
+\begin{gather*}
+\widetilde W_{\eps,m}=\Bigl\{\phi:\ \|\nabla\phi\|_{L^2(\Omega_m)}<\infty,\ \iint_{\Omega_m}\gp\phi=0\Bigr\},\\
+\widetilde X_{\eps,m}=\Bigl\{\psi:\ \|\nabla\psi\|_{L^2(\Omega_m)}<\infty,\ \int_0^{2m\pi}\frac{\psi(x,0)}{1+\eps\cos x}\dd x=0\Bigr\},
+\end{gather*}
+for magnetic potentials and stream functions, vorticities in $\widetilde X_{\eps,m}^*$, and $D_{\eps,m}=-\{\phi_\eps,\cdot\}:\widetilde X_{\eps,m}\supset D(D_{\eps,m})\to\widetilde W_{\eps,m}$.
+
+\emph{Bloch sectors.} The operators $P_jf(x,y):=\frac1m\sum_{k=0}^{m-1}e^{-2\pi ijk/m}f(x+2\pi k,y)$, $j=0,\dots,m-1$, split a complex $2m\pi$-periodic function into $(j/m)$-Bloch parts; they commute with $D_\eps$, $\Delta$ and multiplication by $\gp$. If $f$ is $(j/m)$-Bloch with $j\ne0$, then $\iint_{\Omega_m}\gp f=\sum_ke^{2\pi ijk/m}\iint_S\gp f=0$ and likewise $\int_0^{2m\pi}f(x,0)(1+\eps\cos x)^{-1}\dd x=0$, so both constraints hold automatically, for $f$ and for its real and imaginary parts. Also $\iint_{\Omega_m}|\nabla f|^2=m\|f\|_{\alpha}^2$, and for $f$ in sector $j$ and $g$ in sector $j'\ne j$ the integrals of $\nabla f\cdot\nabla\conj g$ and $\gp f\conj g$ over $\Omega_m$ vanish.
+
+\begin{proof}[Proof of Corollary B]
+\emph{Eigenfunctions.} For $j=1,\dots,m-1$ let $v_j=(\phi_j,\omega_j)$ be an eigenvector given by Theorem~A for $\alpha=j/m$, with eigenvalue $\lambda_j>0$ (the unstable eigenvalues are real by \cite[Lemma~3.1(ii)]{LLZ26}); it is $2m\pi$-periodic. Since \eqref{eq:lin} has real coefficients, $\conj{v_j}$ is an eigenvector with the same eigenvalue, in sector $m-j$, and so are the real functions $\operatorname{Re}v_j$ and $\operatorname{Im}v_j$. If $j\ne m-j$, then $v_j$ and $\conj{v_j}$ lie in different sectors, so $\operatorname{Re}v_j=(v_j+\conj{v_j})/2$ and $\operatorname{Im}v_j=(v_j-\conj{v_j})/2i$ are linearly independent. If $m$ is even and $j=m/2$, at least one of $\operatorname{Re}v_j$, $\operatorname{Im}v_j$ is nonzero. Taking one $j$ from each pair $\{j,m-j\}$ with $j\ne m-j$ gives $2\lfloor(m-1)/2\rfloor$ real eigenfunctions, and the self-conjugate sector $j=m/2$ gives one more when $m$ is even: $m-1$ in all, linearly independent because their sector components are. Each is $2m\pi$-periodic, has finite energy, and its potential and stream function satisfy the constraints of $\widetilde W_{\eps,m}$ and $\widetilde X_{\eps,m}$ by the remark on sectors. Testing \eqref{eq:ham} in sector $j$ against $P_jf$ for real $2m\pi$-periodic test functions $f$ shows that they solve the weak form of \eqref{eq:lin} on $\Omega_m$ used by LLZ.
+
+\emph{Negative index.} Let $W_j:=F_{j/m}+t_jH_{j/m}$ be the direction of Theorem~A's proof for $\alpha=j/m$, $1\le j\le m-1$. The real and imaginary parts of $\Psi_\delta$ (Proposition~\ref{prop:closure}) and of $\Psi_H$ (Lemma~\ref{lem:bump}) lie in $\widetilde X_{\eps,m}\cap D(D_{\eps,m})$, and their images converge in $\widetilde W_{\eps,m}$ to the real and imaginary parts of $W_j$. So each $W_j$ lies in the complexification of $\overline{\Rang(D_{\eps,m})}$. The Hermitian extension of the energy form on $\Omega_m$ is $m\,\cQ_\eps$ on each sector, and different sectors are orthogonal for it, so it is negative definite on the complex span of $W_1,\dots,W_{m-1}$, of complex dimension $m-1$. For a bounded symmetric form on a real Hilbert space, the negative index of its Hermitian extension to the complexification equals its own negative index (complexify the spectral subspace of the associated self-adjoint operator for $(-\infty,0)$). Hence $n^-(\At_{\eps,m}|_{\overline{\Rang(D_{\eps,m})}})\ge m-1$, and the same holds on $\Rang(D_{\eps,m})$ by density.
+\end{proof}
+
+For $m=2$ the corollary contains LLZ Theorem~1.5(1) for $0<\eps<1$, and for every odd $m\ge3$ it answers the question of LLZ Remark~7.1.
+
+\section{The Harris sheet: proof of Theorem C}\label{sec:harris}
+
+Let $\eps=0$: $\phi_0=\ln\cosh y$, $B_0=(\tanh y,0)$, $D_0=\tanh y\,\partial_x$, $g'_0=2\sech^2y$, $\At_0=-\Delta-2\sech^2y$, and $\cQ_0(f,g)=\int_S(\nabla f\cdot\nabla\conj g-2\sech^2y\,f\conj g)$.
+
+\begin{lemma}\label{lem:trace}
+\begin{enumerate}[label=(\alph*)]
+\item If $f\in H^1_{\rm loc}(\R^2)$ and $\int_{(a,a+2\pi)\times(-1,1)}|f|^2/y^2<\infty$, then the trace $f(\cdot,0)$ vanishes on $(a,a+2\pi)$.
+\item The trace $f\mapsto f(\cdot,0)$ is continuous on $X_\alpha$ for $\alpha\in\R\setminus\Z$, and on $\widetilde W_{0,m}$ with the norm $\|\nabla f\|_{L^2(\Omega_m)}$ for $m\ge1$.
+\item Every element of the closure of $\Rang(D_0)$ in $X_\alpha$, $\alpha\in\R\setminus\Z$, and every element of the closure of $\Rang(D_{0,m})$ in $\widetilde W_{0,m}$, $m\ge1$, has zero trace on $y=0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) For a.e.\ $x$, $f(x,\cdot)$ is absolutely continuous on $(-1,1)$ with $\int_{-1}^1|f(x,y)|^2y^{-2}\dd y<\infty$, which forces $f(x,0)=0$; the trace of an $H^1$ function agrees a.e.\ with this restriction.
+(b) For $X_\alpha$ this is Lemma~\ref{lem:bloch}(c). Let $f\in\widetilde W_{0,m}$, let $\bar f(y)$ be the mean of $f(\cdot,y)$ over $(0,2m\pi)$ and $\tilde f:=f-\bar f$. Since $\tilde f(\cdot,y)$ has mean zero, $\int_0^{2m\pi}|\tilde f|^2\dd x\le m^2\int_0^{2m\pi}|\partial_xf|^2\dd x$; with $|\nabla\tilde f|\le|\nabla f|$ in $L^2$ and the trace theorem on $(0,2m\pi)\times(-1,1)$, $\|\tilde f(\cdot,0)\|_{L^2}\le C\|\nabla f\|_{L^2(\Omega_m)}$. Next, $|\bar f'|^2\le(2m\pi)^{-1}\int_0^{2m\pi}|\partial_yf|^2\dd x$, so $|\bar f(y)-\bar f(0)|\le|y|^{1/2}(2m\pi)^{-1/2}\|\nabla f\|_{L^2(\Omega_m)}$. As $g'_0=2\sech^2y$ does not depend on $x$, the constraint $\iint g'_0f=0$ reads $\int_\R2\sech^2y\,\bar f(y)\dd y=0$, and since $\int_\R2\sech^2y\dd y=4$,
+\[
+|\bar f(0)|=\frac14\Bigl|\int_\R2\sech^2y\,\bigl(\bar f(y)-\bar f(0)\bigr)\dd y\Bigr|\le\frac{\int_\R2\sech^2y\,|y|^{1/2}\dd y}{4\,(2m\pi)^{1/2}}\,\|\nabla f\|_{L^2(\Omega_m)}.
+\]
+Hence $\|f(\cdot,0)\|_{L^2(0,2m\pi)}\le(2m\pi)^{1/2}|\bar f(0)|+\|\tilde f(\cdot,0)\|_{L^2}\le C_m\|\nabla f\|_{L^2(\Omega_m)}$.
+(c) If $f=D_0\psi$ with $\psi$ in the domain, then $|f|^2/y^2=|\partial_x\psi|^2\tanh^2y/y^2\le|\partial_x\psi|^2$, which is integrable, so $f$ has zero trace by (a). By (b) the kernel of the trace is closed, so it contains the closure of the range.
+\end{proof}
+
+\begin{lemma}\label{lem:halfline}
+If $c\in H^1_{\rm loc}(\R)$, $c'\in L^2(\R)$, $\int\sech^2y|c|^2<\infty$ and $c(0)=0$, then
+\[
+\int_\R\bigl(|c'|^2-2\sech^2y\,|c|^2\bigr)\dd y=\int_\R\tanh^2y\,\Bigl|\Bigl(\frac{c}{\tanh y}\Bigr)'\Bigr|^2\dd y\ \ge0 .
+\]
+\end{lemma}
+
+\begin{proof}
+On $[a,b]\subset(0,\infty)$ write $c=hw$ with $h=\tanh y$, so that $h''=-2\sech^2y\,h$. Expanding $|c'|^2=|h'w+hw'|^2$ and integrating $hh'(|w|^2)'$ by parts gives
+\[
+\int_a^b\bigl(|c'|^2-2\sech^2y\,|c|^2\bigr)=\int_a^bh^2|w'|^2+\Bigl[\frac{h'}{h}|c|^2\Bigr]_a^b .
+\]
+As $a\to0^+$, $\frac{h'}{h}|c(a)|^2\le\frac{2}{a}\,a\int_0^a|c'|^2\to0$, using $c(0)=0$; as $b\to\infty$, $h'/h=\sech^2b/\tanh b\to0$ exponentially while $|c(b)|^2=O(b)$. The half-line $(-\infty,0)$ is the same.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~C]
+\emph{Sectors $\alpha\notin\Z$.} Let $f\in\overline{\Rang(D_0)}\subset X_\alpha$ and expand $f=\sum_kf_k(y)e^{i(k+\alpha)x}$. By Lemma~\ref{lem:trace}(c), $f_k(0)=0$ for every $k$ (the Fourier coefficients of the trace). Since $g'_0$ does not depend on $x$, Parseval and Lemma~\ref{lem:halfline} give
+\[
+\cQ_0[f]=2\pi\sum_k\Bigl((k+\alpha)^2\|f_k\|^2_{L^2(\R)}+\int_\R\bigl(|f_k'|^2-2\sech^2y\,|f_k|^2\bigr)\Bigr)\ge d_\alpha^2\int_S|f|^2,
+\]
+so the form is positive definite on $\overline{\Rang(D_0)}$ and $n^-(L|_{\Rang(BA)})=0$. By Lemma~\ref{lem:G} (which allows $\eps=0$) and \eqref{eq:index}, $E^u=E^s=\{0\}$, so $X\times Y=E^c$ and $|e^{tJL}|\le M(1+|t|^3)$; in particular $\sigma(JL)\subset i\R$.
+
+\emph{Co-periodic sector.} For $\alpha\in\Z$ the problem is the co-periodic one, which is spectrally stable by \cite[Theorem~1.5(2)]{LLZ26}. The same computation shows directly that $n^-(\At_0|_{\Rang(D_0)})=0$ there: $D_0\psi$ has zero $x$-mean and zero trace on $y=0$, and each mode $k\ne0$ contributes at least $k^2\|f_k\|^2\ge0$.
+
+\emph{Period $2m\pi$.} The complexified $2m\pi$-periodic problem is the direct sum of the sectors $\alpha=j/m$, $j=0,\dots,m-1$ (Section~\ref{sec:multi}), so its spectrum is the union of theirs and lies in $i\R$. By Lemma~\ref{lem:trace}(c) every element of $\Rang(D_{0,m})$ has zero trace on $y=0$ and, being a $D_0$-image, zero mean in $x$; the Fourier computation with wavenumbers $k/m$, $k\ne0$, gives $n^-(\At_{0,m}|_{\Rang(D_{0,m})})=0$.
+\end{proof}
+
+\begin{remark}[Energy argument]
+Without the index theorem: if $JL(\phi,\omega)=\lambda(\phi,\omega)$ with $\operatorname{Re}\lambda\ne0$, then $\lambda\phi=BA\omega\in\Rang(B)$ and the conserved energy gives $\operatorname{Re}\lambda\,\bigl(\langle L\phi,\phi\rangle+\langle A\omega,\omega\rangle\bigr)=0$, so $\langle L\phi,\phi\rangle+\|\omega\|^2_{X^*}=0$; with $\langle L\phi,\phi\rangle\ge0$ on $\Rang(B)$ this forces $\omega=0$ and $\phi=0$. At $\eps=0$ this rules out growing modes for every period without using (G3).
+\end{remark}
+
+\begin{remark}[The test function of LLZ at $\eps=0$]\label{rem:llz0}
+At $\eps=0$ the variables of \cite[(2.63)--(2.64)]{LLZ26} are $(\theta_0,\gamma_0)=(x,\tanh y)$, so the test function \cite[(3.40)]{LLZ26} used in \cite[\S7.2]{LLZ26} is $\tilde\psi_0=\cos(x/2)\,(1-\tanh^2y)^{1/4}=\cos(x/2)\sech^{1/2}y$. Its trace on $y=0$ is $\cos(x/2)\ne0$, so $\tilde\psi_0\notin\overline{\Rang(D_{0,2})}$ by Lemma~\ref{lem:trace}(c) with $m=2$. Concretely, the potential $2\sin(x/2)\sech^{1/2}y/\tanh y$ with $D_0$-image $\tilde\psi_0$ has a non-integrable singularity $|\nabla\psi|^2\sim y^{-4}$ at $y=0$. With LLZ's own criterion \cite[(7.7)]{LLZ26}, Theorem~C gives stability at $\eps=0$.
+\end{remark}
+
+\begin{remark}[Flux freezing]
+Lemma~\ref{lem:trace} is the linearised form of flux freezing on the null line: by \eqref{eq:lin}, $\partial_t\phi=\tanh y\,\partial_x\psi$ vanishes on $y=0$, so $\phi(x,0,t)$ does not change. For $\eps>0$ the field vanishes only at the X- and O-points, and the twisted mode uses exactly the freedom at the X-points.
+\end{remark}
+
+\section{Relation to the proof of LLZ Theorem 1.5(1)}\label{sec:llz}
+
+LLZ \S7.2 verifies (G1)--(G2) for \cite[(7.6)]{LLZ26} as for \cite[(7.3)]{LLZ26}, verifies (G3)--(G4) through \cite[Corollaries 3.5, 3.6]{LLZ26}, takes the test function \cite[(3.40)]{LLZ26}, states that it lies in $\Rang(D_{\eps,2})$ by an argument similar to \cite[Lemma 3.10]{LLZ26}, and obtains the sign from \cite[(3.41)]{LLZ26}. For $0<\eps<1$ the companion paper \cite[\S5]{Ano26} shows, in the Euler setting, that (3.40) changes sign across curves on which its modulus is positive, so that it is not in $H^1_{\rm loc}$, and that the $\eps$-independent spectra of \cite[Theorem~3.4(2)]{LLZ26}, from which (3.41) and Corollaries 3.5--3.6 are derived, do not hold for $\eps>0$; the counts stated in those corollaries may hold, but they are without proof for $\eps>0$. The present proof of the double-periodic case ($m=2$, $\alpha=\tfrac12$) replaces each step:
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Step in LLZ \S7.2 & Here\\
+\midrule
+(G3)--(G4) via Corollaries 3.5, 3.6 & Lemma~\ref{lem:G} (compactness in the Bloch sector)\\
+test function (3.40) & $F_{1/2}+tH$ (\eqref{eq:F}, Lemma~\ref{lem:bump})\\
+membership via Lemma 3.10 & Proposition~\ref{prop:closure}, Lemma~\ref{lem:bump}\\
+sign via (3.41) & Lemma~\ref{lem:mode} and \eqref{eq:negative}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent At $\eps=0$, Theorem~C shows that the double-periodic linearisation is spectrally stable.
+
+\section{Computations}\label{sec:comp}
+
+The proofs use no numerical computation beyond elementary bounds. The accompanying files check the following, with exact symbolic arithmetic (SymPy) and ball arithmetic (Arb~\cite{Joh17,Joh18} through python-flint). No check relies on assertions, so each one still reports a failure when Python runs with assertions disabled, and each script contains negative controls that must not pass.
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item The identities \ref{F1}--\ref{F5}, \eqref{eq:Dy}, \eqref{eq:eta}, \eqref{eq:grad-eta}, $\eta(0,y)=y$, $\partial_x\tau_\eps(0,y)=1/(\cosh y+\eps)$, $\partial_c\,2\arsinh\sqrt{c/2}=1/\sqrt{c(c+2)}$, the formula for $u(u+2)$ in Lemma~\ref{lem:M}(d), the formula for $D_\eps A$ in Section~\ref{sec:closure}, $\int_S|\nabla b|^2=15\pi^2/32$, $\int_1^3\sin^2\frac{\pi(y-1)}2\dd y=1$, the optimisation in the proof of Theorem~A, the identity of Lemma~\ref{lem:halfline}, and the formulas at $\eps=0$ in Remark~\ref{rem:llz0} (exact symbolic arithmetic).
+\item The numerical inequalities: $u_K>0.42$ in \eqref{eq:uK}; $2\sinh^2\tfrac14>\tfrac1{16}$ and $2\sinh^21-2>\tfrac1{16}$ in Lemma~\ref{lem:M}; $\sinh1<1.2$ and $1.2\sqrt2<1.7$ in the gradient bounds; $e^2>4$ in \eqref{eq:gp}; $\sinh1/(\cosh3+1)>0.1$ in Lemma~\ref{lem:bump}; $k_1>0.2$ (ball-arithmetic quadrature) and $\frac{128}{15\pi^2}k_1^2>0.034$ in \eqref{eq:negative}; and the elementary alternative $(\cosh3+1)^{-1}>0.09$, $\frac{128}{15\pi^2}0.09^2>0.0070$.
+\item Floating-point illustrations, not used in the proofs, at $\eps\in\{0.05,0.3,0.5,0.8,0.95\}$ and $\alpha\in\{\tfrac13,\tfrac12,\tfrac23,\sqrt2-1\}$: $\cQ_\eps[F_\alpha]=0$; vanishing integrals of $\tau_\eps$ over closed field lines; formula \eqref{eq:linvar} for the bump and the value of $\cQ_\eps[F_\alpha+tH]$; the identity $D_\eps\Psi_\delta=F_\alpha+e_\delta$ at random points (directional differences along $B_\eps$), for $\delta=\delta_0,\delta_0/3,\delta_0/10,\delta_0/30$; the observed values of $\|e_\delta\|^2_\alpha/\delta$, approximately constant in $\delta$, and $e_\delta=0$ at all sampled points outside the disc of radius $r_\delta$; and $D_\eps\Psi_H=H$. At $\eps=0$: the lowest Dirichlet eigenvalue of $-\partial_y^2-2\sech^2y$ on $(0,L)$ is positive while that on $(-L,L)$ is close to $-1$, and the energy of $\tilde\psi_0$ on $\Omega_2$ is $-5\pi^2/4$, as in \cite[(3.41)]{LLZ26}.
+\end{enumerate}
+
+\section*{Acknowledgements and licence}
+The text of this paper is released under CC0-1.0 and the accompanying code under the MIT licence.
+
+\section*{Data and code availability}
+Version 0.1.0-candidate of the verification bundle is archived on Zenodo and held in a GitHub repository, at the two addresses below. Its script \texttt{verify.sh full} replays every check and compares each output with the reference.
+\begin{center}\small
+\href{https://doi.org/10.5281/zenodo.25605511}{doi:10.5281/zenodo.25605511}\\
+\url{https://github.com/ipitchford/kelvin-stuart-magnetic-islands}
+\end{center}
+
+\begin{thebibliography}{99}
+\bibitem{Ano26} Anonymous, An explicit negative direction for Kelvin--Stuart vortex rows, and complete proofs of their multi-periodic and modulational instability, Evidence Press (2026), doi:10.5281/zenodo.25600802.
+\bibitem{BW80} D.~Biskamp and H.~Welter, Coalescence of magnetic islands, \emph{Phys. Rev. Lett.} \textbf{44} (1980), 1069--1072.
+\bibitem{Bon83} A.~Bondeson, Linear analysis of the coalescence instability, \emph{Phys. Fluids} \textbf{26} (1983), 1275--1278.
+\bibitem{FKK65} V.~M.~Fadeev, I.~F.~Kvabtskhava and N.~N.~Komarov, Self-focusing of local plasma currents, \emph{Nucl. Fusion} \textbf{5} (1965), 202--209.
+\bibitem{FK77} J.~M.~Finn and P.~K.~Kaw, Coalescence instability of magnetic islands, \emph{Phys. Fluids} \textbf{20} (1977), 72--78.
+\bibitem{FKR63} H.~P.~Furth, J.~Killeen and M.~N.~Rosenbluth, Finite-resistivity instabilities of a sheet pinch, \emph{Phys. Fluids} \textbf{6} (1963), 459--484.
+\bibitem{Har62} E.~G.~Harris, On a plasma sheath separating regions of oppositely directed magnetic field, \emph{Nuovo Cimento} \textbf{23} (1962), 115--121.
+\bibitem{Joh17} F.~Johansson, Arb: efficient arbitrary-precision midpoint-radius interval arithmetic, \emph{IEEE Trans. Comput.} \textbf{66} (2017), 1281--1292.
+\bibitem{Joh18} F.~Johansson, Numerical integration in arbitrary-precision ball arithmetic, in: \emph{Mathematical Software -- ICMS 2018}, Lecture Notes in Comput. Sci. \textbf{10931}, Springer, 2018, 255--263.
+\bibitem{Kat95} T.~Kato, \emph{Perturbation Theory for Linear Operators}, reprint of the 1980 edition, Springer, 1995.
+\bibitem{LLZ26} S.~Liao, Z.~Lin and H.~Zhu, On the stability and instability of Kelvin--Stuart cat's-eye flows, \emph{Invent. Math.} \textbf{245} (2026), 1215--1376, doi:10.1007/s00222-026-01426-4; arXiv:2304.00264v4.
+\bibitem{LZ22a} Z.~Lin and C.~Zeng, Instability, index theorem, and exponential trichotomy for linear Hamiltonian PDEs, \emph{Mem. Amer. Math. Soc.} \textbf{275} (2022), no.~1347.
+\bibitem{LZ22b} Z.~Lin and C.~Zeng, Separable Hamiltonian PDEs and turning point principle for stability of gaseous stars, \emph{Comm. Pure Appl. Math.} \textbf{75} (2022), 2511--2572.
+\bibitem{PW79} P.~L.~Pritchett and C.~C.~Wu, Coalescence of magnetic islands, \emph{Phys. Fluids} \textbf{22} (1979), 2140--2146.
+\bibitem{YM13} Z.~Yoshida and P.~J.~Morrison, Unfreezing Casimir invariants: singular perturbations giving rise to forbidden instabilities, arXiv:1303.0887 (2013).
+\bibitem{ZZZ21} C.~Zhai, Z.~Zhang and W.~Zhao, Long time behavior of Alfv\'en waves in a flowing plasma: generation of the magnetic island, \emph{Arch. Ration. Mech. Anal.} \textbf{242} (2021), 1317--1394.
+\end{thebibliography}
+
+\end{document}
